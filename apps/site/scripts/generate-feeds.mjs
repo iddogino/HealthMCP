@@ -7,7 +7,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://healthmcp.cc';
 const staticRoutes = [
   { loc: '/', lastmod: '2026-11-27' },
-  { loc: '/connect', lastmod: '2026-11-27' },
+  { loc: '/connect', lastmod: '2026-11-28' },
   { loc: '/privacy', lastmod: '2026-09-08' },
   { loc: '/support', lastmod: '2026-11-17' },
 ];
