@@ -10,6 +10,8 @@ export type Post = {
   author: string;
   image?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   draft?: boolean;
   body: string;
 };
@@ -34,6 +36,8 @@ export function parsePost(slug: string, raw: string): Post {
     author: meta.author || 'Iddo Gino',
     image: meta.image || undefined,
     imageAlt: meta.imageAlt || undefined,
+    imageWidth: Number(meta.imageWidth) || undefined,
+    imageHeight: Number(meta.imageHeight) || undefined,
     draft: meta.draft === 'true',
     body: m[2],
   };
