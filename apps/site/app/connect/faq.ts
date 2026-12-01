@@ -1,7 +1,7 @@
 export type Faq = { q: string; a: string; link?: { href: string; label: string } };
 
 export const faqs: Faq[] = [
-  { q: 'Which AI assistants work with Health MCP?', a: 'Any MCP client that can run a local stdio MCP server on your computer, such as Codex CLI (see step 2). Assistants whose connector settings accept only a remote MCP URL cannot run the trusted client, so they cannot use this connection.' },
+  { q: 'Which AI assistants work with Health MCP?', a: 'Any MCP client that can run a local stdio MCP server on your computer, such as Codex CLI (see step 2). Assistants whose connector settings accept only a remote MCP URL cannot run the trusted client, so they cannot use this connection.', link: { href: '/blog/connect-apple-health-to-claude', label: 'Setting up Claude Desktop or Claude Code' } },
   { q: 'What do I need on my computer?', a: 'Node.js 22 or newer, a directory you control for the exported client, and an MCP client that supports local stdio servers. The client bundle includes its own dependencies, so there is nothing else to install.' },
   { q: 'Is Health MCP free?', a: 'Yes. Health MCP is free on the App Store and requires an iPhone running iOS 18 or later.' },
   { q: 'Can the Health MCP service see my health data?', a: 'No. Each file is encrypted with AES-256-GCM on your iPhone before upload, and your private key is never sent to the service. A separate catalog shows which kinds of data exist and their date coverage, but measurements stay inside the encrypted files.', link: { href: '/privacy', label: 'Read the privacy details' } },
