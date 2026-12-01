@@ -4,6 +4,8 @@ description: Connect Apple Health to Claude three ways: the native iPhone integr
 date: 2026-12-01
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
+imageWidth: 1024
+imageHeight: 683
 imageAlt: Apple Watch showing Move, Exercise and Stand activity rings, the kind of Apple Health data you can connect to Claude
 ---
 

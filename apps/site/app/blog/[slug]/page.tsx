@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
   const meta = pageMeta(`/blog/${post.slug}`, post.title, post.description);
-  const images = post.image ? [{ url: post.image, alt: post.imageAlt ?? post.title }] : meta.openGraph?.images;
+  const images = post.image ? [{ url: post.image, alt: post.imageAlt ?? post.title, width: post.imageWidth, height: post.imageHeight }] : meta.openGraph?.images;
   return { ...meta, openGraph: { ...meta.openGraph, type: 'article', publishedTime: post.date, modifiedTime: post.updated ?? post.date, authors: [post.author], images }, twitter: { ...meta.twitter, images: post.image ? [post.image] : meta.twitter?.images } };
 }
 
@@ -36,7 +36,7 @@ export default async function BlogPost({ params }: Props) {
     <nav className="breadcrumbs" aria-label="Breadcrumb"><a href="/blog">Blog</a></nav>
     <h1>{post.title}</h1>
     <p className="article-meta">By {post.author} · <time dateTime={post.date}>{formatDate(post.date)}</time>{post.updated && post.updated !== post.date ? <> · Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></> : null}</p>
-    {post.image ? <img className="article-hero" src={post.image} alt={post.imageAlt ?? ''} /> : null}
+    {post.image ? <img className="article-hero" src={post.image} alt={post.imageAlt ?? ''} width={post.imageWidth} height={post.imageHeight} fetchPriority="high" /> : null}
     <div className="article-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(post.body) }} />
     <aside className="article-cta"><strong>Bring Apple Health to your assistant, privately.</strong><p>Health MCP encrypts your data on your iPhone with a key only you hold. Free on the App Store.</p><a className="cta" href={APP_STORE_URL}>Get Health MCP</a> <a className="text-link" href="/connect">Setup guide</a></aside>
   </main>;
