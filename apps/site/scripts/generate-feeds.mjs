@@ -1,4 +1,4 @@
-// Writes public/sitemap.xml and public/blog/rss.xml from static routes + content/blog/*.md.
+// Writes public/sitemap.xml, public/blog/rss.xml and the llms.txt Blog section from static routes + content/blog/*.md.
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -29,4 +29,9 @@ writeFileSync(join(root, 'public/sitemap.xml'), `<?xml version="1.0" encoding="U
 
 mkdirSync(join(root, 'public/blog'), { recursive: true });
 writeFileSync(join(root, 'public/blog/rss.xml'), `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Health MCP Blog</title><link>${SITE}/blog</link><atom:link href="${SITE}/blog/rss.xml" rel="self" type="application/rss+xml"/><description>Guides to connecting Apple Health with AI assistants, privately.</description><language>en</language>${posts.map((p) => `<item><title>${esc(p.title)}</title><link>${SITE}/blog/${p.slug}</link><guid>${SITE}/blog/${p.slug}</guid><pubDate>${new Date(`${p.date}T12:00:00Z`).toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('')}</channel></rss>\n`);
+const llmsPath = join(root, 'public/llms.txt');
+const llmsBase = readFileSync(llmsPath, 'utf8').split('\n## Blog\n')[0].trimEnd();
+const llmsBlog = posts.length ? `\n\n## Blog\n\n${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).join('\n')}` : '';
+writeFileSync(llmsPath, `${llmsBase}${llmsBlog}\n`);
+
 console.log(`feeds: ${urls.length} sitemap URLs, ${posts.length} posts`);

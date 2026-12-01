@@ -20,3 +20,8 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 - [Connect your assistant](https://healthmcp.cc/connect): step-by-step setup guide
 - [Privacy](https://healthmcp.cc/privacy): what is stored, encryption details, retention and deletion
 - [Support](https://healthmcp.cc/support): first sync, permissions, pairing, keys, notifications, storage limits
+- [Blog](https://healthmcp.cc/blog): guides to connecting Apple Health with AI assistants
+
+## Blog
+
+- [How to Connect Apple Health to Claude (3 Ways, 2026)](https://healthmcp.cc/blog/connect-apple-health-to-claude): Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
