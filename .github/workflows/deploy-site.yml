@@ -27,6 +27,11 @@ jobs:
       - run: npm ci
       - run: npm --prefix apps/site ci
       - run: npm run typecheck:site
+      - name: Snapshot live sitemap (for IndexNow diff)
+        run: curl -fsS https://healthmcp.cc/sitemap.xml -o "$RUNNER_TEMP/live-sitemap.xml" || true
       - run: npm run deploy:site
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - name: Submit changed URLs to IndexNow
+        continue-on-error: true
+        run: node apps/site/scripts/indexnow.mjs "$RUNNER_TEMP/live-sitemap.xml"
