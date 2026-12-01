@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
-import { pageMeta } from '@/lib/seo';
+import { SITE, pageJsonLd, pageMeta } from '@/lib/seo';
 import { formatDate, posts } from '@/lib/posts';
 
-export const metadata: Metadata = pageMeta('/blog', 'Blog', 'Guides to connecting Apple Health with AI assistants over MCP, privately, plus notes on health data, encryption and setup.');
+
+const description = 'Guides to connecting Apple Health with AI assistants over MCP, privately, plus notes on health data, encryption and setup.';
+export const metadata: Metadata = pageMeta('/blog', 'Blog', description);
+const base = pageJsonLd('/blog', 'Blog', description, 'Blog');
+const jsonLd = { ...base, '@graph': [{ ...base['@graph'][0], blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}/blog/${p.slug}`, datePublished: p.date, dateModified: p.updated ?? p.date })) }, ...base['@graph'].slice(1)] };
 
 export default function Blog() {
   return <main className="guide wrap blog-index">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     <p className="eyebrow">THE HEALTH MCP BLOG</p>
     <h1>Guides and notes.</h1>
     <p className="lead">How to bring Apple Health into your AI assistant without giving up control of your data.</p>

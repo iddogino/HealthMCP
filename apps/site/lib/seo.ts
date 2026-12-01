@@ -15,3 +15,19 @@ export function pageMeta(path: string, title: string, description: string): Meta
 }
 
 export const siteMeta = { ogImage };
+
+export const SITE = 'https://healthmcp.cc';
+
+export const orgNode = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Health MCP', url: `${SITE}/`, logo: `${SITE}/icon.svg`, email: 'privacy@healthmcp.cc', founder: { '@type': 'Person', name: 'Iddo Gino' }, sameAs: ['https://github.com/iddogino/HealthMCP', APP_STORE_URL] };
+
+export function breadcrumbNode(trail: { name: string; path: string }[]) {
+  return { '@type': 'BreadcrumbList', itemListElement: [{ name: 'Home', path: '/' }, ...trail].map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: `${SITE}${t.path}` })) };
+}
+
+export function pageJsonLd(path: string, name: string, description: string, type = 'WebPage') {
+  return { '@context': 'https://schema.org', '@graph': [
+    { '@type': type, '@id': `${SITE}${path}#page`, url: `${SITE}${path}`, name, description, publisher: { '@id': `${SITE}/#org` } },
+    breadcrumbNode([{ name, path }]),
+    orgNode,
+  ] };
+}

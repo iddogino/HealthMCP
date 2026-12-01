@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { APP_STORE_URL, pageMeta } from '@/lib/seo';
+import { APP_STORE_URL, breadcrumbNode, orgNode, pageMeta } from '@/lib/seo';
 import { formatDate, getPost, posts, renderMarkdown } from '@/lib/posts';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -27,11 +27,8 @@ export default async function BlogPost({ params }: Props) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, dateModified: post.updated ?? post.date, author: { '@type': 'Person', name: post.author }, publisher: { '@id': 'https://healthmcp.cc/#org' }, mainEntityOfPage: url, url, image: post.image ? new URL(post.image, 'https://healthmcp.cc').href : 'https://healthmcp.cc/og.png' },
-      { '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://healthmcp.cc/' },
-        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://healthmcp.cc/blog' },
-        { '@type': 'ListItem', position: 3, name: post.title, item: url },
-      ] },
+      breadcrumbNode([{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${post.slug}` }]),
+      orgNode,
     ],
   };
   return <main className="guide wrap article">
