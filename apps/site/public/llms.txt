@@ -24,4 +24,5 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Best Apple Health MCP Servers (Honest Comparison, 2026)](https://healthmcp.cc/blog/best-apple-health-mcp-servers): Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.
 - [How to Connect Apple Health to Claude (3 Ways, 2026)](https://healthmcp.cc/blog/connect-apple-health-to-claude): Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
