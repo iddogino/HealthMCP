@@ -2,6 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
+updated: 2026-12-02
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -94,7 +95,7 @@ Everything before the `--` is Claude's own flags. Everything after it is the com
 
 ### Choosing a server
 
-Apple Health MCP servers fall into two broad camps.
+Apple Health MCP servers fall into two broad camps. (For a side-by-side of a dozen options, including hosted ones, see our [comparison of Apple Health MCP servers](/blog/best-apple-health-mcp-servers).)
 
 **Export-based open-source servers** read the `export.zip` from Option 2. Take [smarzola/apple-health-mcp](https://github.com/smarzola/apple-health-mcp), which documents this Claude Desktop entry:
 
