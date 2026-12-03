@@ -2,6 +2,7 @@
 title: Best Apple Health MCP Servers (Honest Comparison, 2026)
 description: Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.
 date: 2026-12-02
+updated: 2026-12-03
 author: Iddo Gino
 image: /blog/img/best-apple-health-mcp-servers.webp
 imageWidth: 1024
@@ -152,6 +153,8 @@ Whatever you install, sanity-check it first. Ask: "List the metrics you can see 
 - You don't want health data on anyone else's server: use an export parser.
 - You want continuous sync but no readable data on the vendor's side: use an E2EE relay.
 - You're fine with a vendor processing your data in exchange for convenience: use a hosted server. Read their privacy policy first.
+
+For the longer version, including what metadata E2EE relays still expose and why the AI provider sees your data under every option, read our guide to [private Apple Health MCP setups](/blog/private-apple-health-mcp).
 
 **By client**
 - claude.ai web, Claude mobile, or ChatGPT: you need a hosted remote URL with OAuth, or one of the built-in integrations if you're in the US.

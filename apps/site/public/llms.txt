@@ -24,5 +24,6 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Private Apple Health MCP: Hosted vs Local vs E2EE](https://healthmcp.cc/blog/private-apple-health-mcp): What a private Apple Health MCP protects and what it can't: hosted, local and end-to-end encrypted setups compared by threat model, plus a vendor checklist.
 - [Best Apple Health MCP Servers (Honest Comparison, 2026)](https://healthmcp.cc/blog/best-apple-health-mcp-servers): Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.
 - [How to Connect Apple Health to Claude (3 Ways, 2026)](https://healthmcp.cc/blog/connect-apple-health-to-claude): Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.

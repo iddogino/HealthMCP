@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-03
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -169,7 +169,7 @@ A few limits worth knowing before you start. The client runs locally, so you can
 | **Privacy** | Shared with Anthropic under its health policy | Whole file goes to Anthropic | File stays local; query results go to Anthropic | Encrypted in transit and storage with your key; decrypted results go to Anthropic |
 | **Setup effort** | Lowest | Low, but large files are awkward | Moderate (terminal, config file) | Moderate (iPhone app, Node 22+, config) |
 
-No matter which route you take, whatever Claude reads ends up with Anthropic, under Anthropic's policies. Legal analysts like [Epstein Becker Green](https://www.ebglaw.com/health-law-advisor/health-care-without-the-hospital-chatgpt-health-and-claude-go-direct-to-consumers) point out that HIPAA usually doesn't cover direct-to-consumer AI health tools like these. Your protection comes from the company's own privacy commitments instead, along with consumer-protection rules (the FTC Act, for example) and state privacy laws.
+No matter which route you take, whatever Claude reads ends up with Anthropic, under Anthropic's policies. Legal analysts like [Epstein Becker Green](https://www.ebglaw.com/health-law-advisor/health-care-without-the-hospital-chatgpt-health-and-claude-go-direct-to-consumers) point out that HIPAA usually doesn't cover direct-to-consumer AI health tools like these. Your protection comes from the company's own privacy commitments instead, along with consumer-protection rules (the FTC Act, for example) and state privacy laws. For a deeper look at who can read your data in hosted, local and end-to-end encrypted setups, see [Private Apple Health MCP: hosted vs local vs E2EE](/blog/private-apple-health-mcp).
 
 ## Example prompts to try
 
