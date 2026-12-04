@@ -2,6 +2,7 @@ import { ArrowDown, ArrowUpRight, Check, HeartPulse, KeyRound, LockKeyhole, Smar
 
 import type { Metadata } from 'next';
 import { APP_STORE_URL, orgNode } from '@/lib/seo';
+import { posts } from '@/lib/posts';
 
 export const metadata:Metadata={alternates:{canonical:'/'}};
 
@@ -32,6 +33,7 @@ export default function Home() {
         {[{n:'01',icon:Smartphone,title:'Choose what to sync',body:'Connect Apple Health on your iPhone. Start your first backfill and follow its progress. Later syncs pick up what changed.'},{n:'02',icon:LockKeyhole,title:'Keep your key close',body:'Your phone encrypts every data file before it leaves. Save your private key somewhere safe. It cannot be recovered by the service.'},{n:'03',icon:HeartPulse,title:'Give your assistant context',body:'Pair a compatible MCP client, approve it on your phone, and configure your key in its private execution environment.'}].map(({n,icon:Icon,title,body})=><article key={n}><div className="step-top"><Icon size={25} strokeWidth={1.6}/><span>{n}</span></div><h3>{title}</h3><p>{body}</p></article>)}
       </div>
     </section>
-    <section className="privacy-band"><div className="wrap privacy-inner"><div><p className="eyebrow">THE CLOUD STORES. YOU UNLOCK.</p><h2>Your data has a home.<br />Your key stays with you.</h2></div><div><p>The service stores encrypted files and a small catalog of available data. Your chosen assistant decrypts files in its own execution environment. Share your key only with a client you trust.</p><a className="text-link" href="/privacy">Read the privacy details <ArrowUpRight size={16}/></a></div></div></section>
+    {posts.length>0&&<section id="guides" className="guides wrap"><div className="guides-head"><div><p className="eyebrow">GUIDES</p><h2>Set it up. Understand the tradeoffs.</h2></div><a className="text-link" href="/blog">All guides <ArrowUpRight size={16}/></a></div><ul className="guide-cards">{posts.slice(0,3).map((p)=><li key={p.slug}><a href={`/blog/${p.slug}`}><h3>{p.title}</h3><p>{p.description}</p><span>Read the guide <ArrowUpRight size={14}/></span></a></li>)}</ul></section>}
+    <section className="privacy-band"><div className="wrap privacy-inner"><div><p className="eyebrow">THE CLOUD STORES. YOU UNLOCK.</p><h2>Your data has a home.<br />Your key stays with you.</h2></div><div><p>The service stores encrypted files and a small catalog of available data. Your chosen assistant decrypts files in its own execution environment. Share your key only with a client you trust.</p><a className="text-link" href="/privacy">Read the privacy details <ArrowUpRight size={16}/></a><p className="privacy-more">Weighing your options? <a href="/blog/private-apple-health-mcp">Hosted, local and end-to-end encrypted setups compared</a>.</p></div></div></section>
   </main>;
 }
