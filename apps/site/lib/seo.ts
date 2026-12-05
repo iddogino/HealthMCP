@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import pageDates from './page-dates.json';
 
 export const APP_STORE_URL = 'https://apps.apple.com/app/health-mcp-private-sync/id6809625249';
 
@@ -24,9 +25,11 @@ export function breadcrumbNode(trail: { name: string; path: string }[]) {
   return { '@type': 'BreadcrumbList', itemListElement: [{ name: 'Home', path: '/' }, ...trail].map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: `${SITE}${t.path}` })) };
 }
 
+const dates: Record<string, string> = pageDates;
+
 export function pageJsonLd(path: string, name: string, description: string, type = 'WebPage') {
   return { '@context': 'https://schema.org', '@graph': [
-    { '@type': type, '@id': `${SITE}${path}#page`, url: `${SITE}${path}`, name, description, publisher: { '@id': `${SITE}/#org` } },
+    { '@type': type, '@id': `${SITE}${path}#page`, url: `${SITE}${path}`, name, description, ...(dates[path] && { dateModified: dates[path] }), publisher: { '@id': `${SITE}/#org` } },
     breadcrumbNode([{ name, path }]),
     orgNode,
   ] };

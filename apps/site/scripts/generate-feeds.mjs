@@ -5,12 +5,9 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://healthmcp.cc';
-const staticRoutes = [
-  { loc: '/', lastmod: '2026-11-27' },
-  { loc: '/connect', lastmod: '2026-11-28' },
-  { loc: '/privacy', lastmod: '2026-09-08' },
-  { loc: '/support', lastmod: '2026-11-17' },
-];
+// Last meaningful content change per static route; also drives the visible "Last updated" date and JSON-LD dateModified.
+const pageDates = JSON.parse(readFileSync(join(root, 'lib/page-dates.json'), 'utf8'));
+const staticRoutes = ['/', '/connect', '/privacy', '/support'].map((loc) => ({ loc, lastmod: pageDates[loc] }));
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const dir = join(root, 'content/blog');
