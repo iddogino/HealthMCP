@@ -2,7 +2,7 @@
 title: Best Apple Health MCP Servers (Honest Comparison, 2026)
 description: Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.
 date: 2026-12-02
-updated: 2026-12-03
+updated: 2026-12-07
 author: Iddo Gino
 image: /blog/img/best-apple-health-mcp-servers.webp
 imageWidth: 1024
@@ -22,7 +22,7 @@ HealthKit keeps data on the device. Apple's [HealthKit documentation](https://de
 2. **An iPhone app** with HealthKit permission that syncs your data to a server.
 3. **A self-hosted pipeline** you run yourself.
 
-Transport is the other detail that trips people up. MCP has [two transports](https://modelcontextprotocol.io/docs/learn/architecture): stdio for local processes, Streamable HTTP for remote servers. Remote-only clients (claude.ai custom connectors, ChatGPT) can't launch a stdio process on your laptop. Simple as that.
+Transport is the other detail that trips people up. MCP has [two transports](https://modelcontextprotocol.io/docs/learn/architecture): stdio for local processes, Streamable HTTP for remote servers. Remote-only clients (claude.ai custom connectors, ChatGPT on the web and mobile) can't launch a stdio process on your laptop. Simple as that.
 
 ## The four Apple Health MCP architectures
 
@@ -157,7 +157,7 @@ Whatever you install, sanity-check it first. Ask: "List the metrics you can see 
 For the longer version, including what metadata E2EE relays still expose and why the AI provider sees your data under every option, read our guide to [private Apple Health MCP setups](/blog/private-apple-health-mcp).
 
 **By client**
-- claude.ai web, Claude mobile, or ChatGPT: you need a hosted remote URL with OAuth, or one of the built-in integrations if you're in the US.
+- claude.ai web, Claude mobile, or ChatGPT web and mobile: you need a hosted remote URL with OAuth, or one of the built-in integrations if you're in the US.
 - Claude Desktop, Claude Code, Codex CLI, or Cursor: every architecture works, local stdio included.
 
 **By budget**
@@ -183,7 +183,7 @@ No. Apple ships no Apple Health MCP server and documents no cloud Health API. Re
 
 ### Can I use an Apple Health MCP server with ChatGPT?
 
-Only through a hosted remote server ChatGPT can reach. HealthAPI, for one, [documents ChatGPT setup](https://healthapi.app/apple-health-mcp) on Plus, Pro, Business, Enterprise and Edu plans. Local stdio servers won't work with ChatGPT, and that includes Health MCP. Separately, ChatGPT Health has its own built-in Apple Health connection in the US.
+Only through a hosted remote server ChatGPT can reach. HealthAPI, for one, [documents ChatGPT setup](https://healthapi.app/apple-health-mcp) on Plus, Pro, Business, Enterprise and Edu plans. Local stdio servers, Health MCP included, won't work in ChatGPT on the web or iPhone. OpenAI's Codex CLI does run them, and the ChatGPT desktop app shares Codex's MCP configuration, STDIO servers included. Separately, ChatGPT Health has its own built-in Apple Health connection in the US. Our [ChatGPT Apple Health guide](/blog/connect-apple-health-to-chatgpt) walks through all three routes.
 
 ### What are the free options?
 
