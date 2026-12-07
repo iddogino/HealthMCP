@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-07
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -211,6 +211,6 @@ Anthropic says "we do not use users' health data to train models." Health detail
 
 ## Getting started
 
-In the US, on a paid plan, mostly on your phone? Try the native integration first. It takes about a minute. If you'd rather work in Claude Desktop or Claude Code, you're outside the US, or you want ongoing sync without readable data sitting in someone else's cloud, go with a local MCP bridge. Health MCP is one free option, and the [connect guide](/connect) walks through the full setup.
+In the US, on a paid plan, mostly on your phone? Try the native integration first. It takes about a minute. If you'd rather work in Claude Desktop or Claude Code, you're outside the US, or you want ongoing sync without readable data sitting in someone else's cloud, go with a local MCP bridge. Health MCP is one free option, and the [connect guide](/connect) walks through the full setup. Using OpenAI's tools instead? Our [guide to connecting Apple Health to ChatGPT](/blog/connect-apple-health-to-chatgpt) covers Health in ChatGPT, exports and the Codex route.
 
 *Hero photo: [Apple Watch Sport, Activity Glance](https://www.flickr.com/photos/73322482@N00/16722196893) by Peter Parkes, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
