@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [ChatGPT Health Not Available in Your Country? (2026)](https://healthmcp.cc/blog/chatgpt-health-not-available): ChatGPT Health not available in your country? It's US-only as of Dec 2026. Why, the old waitlist, VPN risks, and the options that work in the UK, EU and Canada.
 - [How to Connect Apple Health to ChatGPT (2026)](https://healthmcp.cc/blog/connect-apple-health-to-chatgpt): ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 - [Private Apple Health MCP: Hosted vs Local vs E2EE](https://healthmcp.cc/blog/private-apple-health-mcp): What a private Apple Health MCP protects and what it can't: hosted, local and end-to-end encrypted setups compared by threat model, plus a vendor checklist.
 - [Best Apple Health MCP Servers (Honest Comparison, 2026)](https://healthmcp.cc/blog/best-apple-health-mcp-servers): Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.

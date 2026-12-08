@@ -2,6 +2,7 @@
 title: How to Connect Apple Health to ChatGPT (2026)
 description: ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 date: 2026-12-07
+updated: 2026-12-08
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-chatgpt.webp
 imageWidth: 1600
@@ -152,7 +153,7 @@ Then there's accuracy. A February 2026 [Nature Medicine study](https://www.natur
 
 ### Is ChatGPT Health available outside the US?
 
-No. As of December 2026, OpenAI's Help Center lists Health as US-only. The January waitlist version left out the EEA, Switzerland and the UK, and we haven't seen OpenAI announce dates for anywhere else. Outside the US, upload an export or use Codex with a local MCP server.
+No. As of December 2026, OpenAI's Help Center lists Health as US-only. The January waitlist version left out the EEA, Switzerland and the UK, and we haven't seen OpenAI announce dates for anywhere else. Outside the US, upload an export or use Codex with a local MCP server. Our guide to [what to do when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available) covers the country-by-country picture, the old waitlist and why we'd skip a VPN.
 
 ### Is ChatGPT Health free?
 
