@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
-updated: 2026-12-07
+updated: 2026-12-08
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -191,7 +191,7 @@ Yes. If you're in the US on a Pro, Max or Ultra plan, the Claude iPhone app can 
 
 ### Can I connect Apple Health to Claude on the free plan or outside the US?
 
-Not with the native feature. Manual exports and local MCP servers in Claude Desktop or Claude Code work regardless of plan or region.
+Not with the native feature. Manual exports and local MCP servers in Claude Desktop or Claude Code work regardless of plan or region. ChatGPT's built-in Health is US-only too; see [your options when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available).
 
 ### Does it work in Claude Desktop or claude.ai on the web?
 
