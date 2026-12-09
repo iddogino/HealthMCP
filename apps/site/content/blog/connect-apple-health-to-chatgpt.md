@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to ChatGPT (2026)
 description: ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 date: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-chatgpt.webp
 imageWidth: 1600
@@ -60,6 +60,8 @@ Just ask. If ChatGPT doesn't pick up your data, put **@Health** in the message. 
 @Health Create a realistic weekly fitness plan based on my health data.
 @Health What stands out in my heart health trends?
 ```
+
+For a full-year recap (best month, workouts by type, ring streaks), try the prompts in our [Apple Watch year in review guide](/blog/apple-watch-year-in-review).
 
 Permissions live in **Settings > Plugins > Health**. Here's a wrinkle. The July launch post said ChatGPT asks before using your data by default. The current Help Center says Health follows your global plugin permission setting, which defaults to "Allow low-risk actions." So go look at the setting yourself. Don't assume either default.
 
