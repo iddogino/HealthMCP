@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-09
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -180,6 +180,8 @@ Any of the routes above can handle these:
 - "Summarize my last 30 days of activity, sleep and heart rate into a short list of questions I could bring to my next doctor's appointment."
 
 Anthropic's own example works well for testing workout data too: "Help me create a training plan for my upcoming half-marathon based on my recent running data."
+
+Want a whole-year version? See [how to make your own Apple Watch year in review](/blog/apple-watch-year-in-review), with eight prompts for a "wrapped" style recap.
 
 **A note on limits:** Claude isn't a doctor. Anthropic [says so itself](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps): "We are not a medical device and cannot provide medical guidance." In a Washington Post test [reported by MacRumors](https://www.macrumors.com/2026/01/27/chatgpt-apple-health-integration-flaws/), ChatGPT graded a reporter's heart health an F from his Apple Watch data. His doctor dismissed the grade. Claude gave him a C, but it also didn't account for the limits of Apple Watch data. So use Claude to spot patterns and come up with questions. Leave the decisions to a clinician.
 
