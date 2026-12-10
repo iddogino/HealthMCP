@@ -2,7 +2,7 @@
 title: How to Connect Apple Health to ChatGPT (2026)
 description: ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 date: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-10
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-chatgpt.webp
 imageWidth: 1600
@@ -136,7 +136,7 @@ We'll quote OpenAI directly. Not legal advice.
 - **Training and ads.** The [July post](https://openai.com/index/health-in-chatgpt/) says connected Apple Health information "and conversations that use it, are not used to train our foundation models or target ads, regardless of the model-training setting you choose." The current [Help Center](https://help.openai.com/en/articles/20001036-health-in-chatgpt) is narrower: your model improvement settings "determine whether conversations that reference your connected Health data... can be used to improve our models." Care about this? Turn off **Improve the model for everyone** in **Settings > Data controls**.
 - **Encryption.** "Information connected in Health receives additional encryption protections." OpenAI doesn't call this end-to-end or user-held-key encryption.
 - **Memories.** Synced data doesn't create memories directly. Health conversations can, though. Use Temporary Chat or switch memory off to avoid it.
-- **HIPAA.** Health in ChatGPT "is not intended for clinical or covered-entity use and does not offer a Business Associate Agreement," and it "is not intended for diagnosis or treatment." Details are in the [Health Privacy Notice](https://openai.com/policies/health-privacy-policy/).
+- **HIPAA.** Health in ChatGPT "is not intended for clinical or covered-entity use and does not offer a Business Associate Agreement," and it "is not intended for diagnosis or treatment." Details are in the [Health Privacy Notice](https://openai.com/policies/health-privacy-policy/), and we unpack what that means in [is ChatGPT Health HIPAA compliant?](/blog/is-chatgpt-health-hipaa-compliant)
 
 Anything coming from plugins, MCP tools or uploaded files counts as ordinary chat content, without Health's separate protections. For what a local, encrypted setup does and doesn't protect, read [our private Apple Health MCP explainer](/blog/private-apple-health-mcp).
 

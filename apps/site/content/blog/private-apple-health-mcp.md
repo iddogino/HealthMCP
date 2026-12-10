@@ -2,6 +2,7 @@
 title: Private Apple Health MCP: Hosted vs Local vs E2EE
 description: What a private Apple Health MCP protects and what it can't: hosted, local and end-to-end encrypted setups compared by threat model, plus a vendor checklist.
 date: 2026-12-03
+updated: 2026-12-10
 author: Iddo Gino
 image: /blog/img/private-apple-health-mcp.webp
 imageWidth: 1600
@@ -67,7 +68,7 @@ Depends which risks you care about. Here's what matters.
 
 **First-party options rely on policy.** OpenAI says Apple Health data connected to [Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) is "not used to train our foundation models or target ads." Anthropic says of Claude's integration, ["We do not use users' health data to train models."](https://www.anthropic.com/news/healthcare-life-sciences) Both launched for US users only, and Anthropic's personal health connectors launched for Pro and Max subscribers. These are promises. Promises change.
 
-**HIPAA probably doesn't apply.** It covers healthcare providers, health plans and their business associates. Consumer apps you pick yourself generally aren't covered entities. Per HHS guidance, once health information reaches an app the patient directed it to, and that app is neither a covered entity nor a business associate, [it is no longer subject to HIPAA's protections](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access-right-health-apps-apis/index.html). Other rules may kick in instead, like the FTC's [Health Breach Notification Rule](https://www.federalregister.gov/documents/2024/05/30/2024-10855/health-breach-notification-rule) and state consumer health data laws. General information, not legal advice.
+**HIPAA probably doesn't apply.** It covers healthcare providers, health plans and their business associates. Consumer apps you pick yourself generally aren't covered entities. Per HHS guidance, once health information reaches an app the patient directed it to, and that app is neither a covered entity nor a business associate, [it is no longer subject to HIPAA's protections](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access-right-health-apps-apis/index.html). Other rules may kick in instead, like the FTC's [Health Breach Notification Rule](https://www.federalregister.gov/documents/2024/05/30/2024-10855/health-breach-notification-rule) and state consumer health data laws. (We go through how this plays out for OpenAI's product in [is ChatGPT Health HIPAA compliant?](/blog/is-chatgpt-health-hipaa-compliant)) General information, not legal advice.
 
 **Accuracy is its own risk.** In a widely reported Washington Post test, ChatGPT graded the same Apple Watch data anywhere from F to B ([9to5Mac](https://9to5mac.com/2026/01/26/apple-watch-user-gave-chatgpt-health-his-data-with-troubling-results/)), and cardiologist Eric Topol called the analysis "baseless" ([MacRumors](https://www.macrumors.com/2026/01/27/chatgpt-apple-health-integration-flaws/)). No privacy architecture fixes bad interpretation.
 
