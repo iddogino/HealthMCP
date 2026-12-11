@@ -19,7 +19,9 @@ export const siteMeta = { ogImage };
 
 export const SITE = 'https://healthmcp.cc';
 
-export const orgNode = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Health MCP', url: `${SITE}/`, logo: `${SITE}/icon.svg`, email: 'privacy@healthmcp.cc', founder: { '@type': 'Person', name: 'Iddo Gino' }, sameAs: ['https://github.com/iddogino/HealthMCP', APP_STORE_URL] };
+export const orgNode = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Health MCP', url: `${SITE}/`, logo: `${SITE}/icon.svg`, email: 'privacy@healthmcp.cc', founder: { '@type': 'Person', '@id': `${SITE}/about#iddo-gino`, name: 'Iddo Gino', url: `${SITE}/about` }, sameAs: ['https://github.com/iddogino/HealthMCP', APP_STORE_URL] };
+
+export const personNode = { '@type': 'Person', '@id': `${SITE}/about#iddo-gino`, name: 'Iddo Gino', url: `${SITE}/about`, sameAs: ['https://github.com/iddogino', 'https://iddogino.com'] };
 
 export function breadcrumbNode(trail: { name: string; path: string }[]) {
   return { '@type': 'BreadcrumbList', itemListElement: [{ name: 'Home', path: '/' }, ...trail].map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: `${SITE}${t.path}` })) };

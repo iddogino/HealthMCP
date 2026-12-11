@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { APP_STORE_URL, breadcrumbNode, orgNode, pageMeta } from '@/lib/seo';
+import { APP_STORE_URL, breadcrumbNode, orgNode, pageMeta, personNode } from '@/lib/seo';
 import { formatDate, getPost, posts, renderMarkdown } from '@/lib/posts';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,7 +26,7 @@ export default async function BlogPost({ params }: Props) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, dateModified: post.updated ?? post.date, author: { '@type': 'Person', name: post.author }, publisher: { '@id': 'https://healthmcp.cc/#org' }, mainEntityOfPage: url, url, image: post.image ? new URL(post.image, 'https://healthmcp.cc').href : 'https://healthmcp.cc/og.png' },
+      { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, dateModified: post.updated ?? post.date, author: post.author === personNode.name ? personNode : { '@type': 'Person', name: post.author }, publisher: { '@id': 'https://healthmcp.cc/#org' }, mainEntityOfPage: url, url, image: post.image ? new URL(post.image, 'https://healthmcp.cc').href : 'https://healthmcp.cc/og.png' },
       breadcrumbNode([{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${post.slug}` }]),
       orgNode,
     ],
@@ -35,7 +35,7 @@ export default async function BlogPost({ params }: Props) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     <nav className="breadcrumbs" aria-label="Breadcrumb"><a href="/blog">Blog</a></nav>
     <h1>{post.title}</h1>
-    <p className="article-meta">By {post.author} · <time dateTime={post.date}>{formatDate(post.date)}</time>{post.updated && post.updated !== post.date ? <> · Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></> : null}</p>
+    <p className="article-meta">By {post.author === personNode.name ? <a href="/about">{post.author}</a> : post.author} · <time dateTime={post.date}>{formatDate(post.date)}</time>{post.updated && post.updated !== post.date ? <> · Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></> : null}</p>
     {post.image ? <img className="article-hero" src={post.image} alt={post.imageAlt ?? ''} width={post.imageWidth} height={post.imageHeight} fetchPriority="high" /> : null}
     <div className="article-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(post.body) }} />
     <aside className="article-cta"><strong>Bring Apple Health to your assistant, privately.</strong><p>Health MCP encrypts your data on your iPhone with a key only you hold. Free on the App Store.</p><a className="cta" href={APP_STORE_URL}>Get Health MCP</a> <a className="text-link" href="/connect">Setup guide</a></aside>
