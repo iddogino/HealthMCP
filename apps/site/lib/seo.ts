@@ -3,15 +3,22 @@ import pageDates from './page-dates.json';
 
 export const APP_STORE_URL = 'https://apps.apple.com/app/health-mcp-private-sync/id6809625249';
 
-const ogImage = { url: '/og.png', width: 1200, height: 630, alt: 'Health MCP — Your health. Your context. Your key.' };
+type OgImage = { url: string; width: number; height: number; alt: string };
 
-export function pageMeta(path: string, title: string, description: string): Metadata {
+const ogImage: OgImage = { url: '/og.png', width: 1200, height: 630, alt: 'Health MCP — Your health. Your context. Your key.' };
+
+export const ogImages = {
+  connect: { url: '/og/connect.png', width: 1200, height: 630, alt: 'Connect Apple Health to your AI assistant in three steps: start on your iPhone, export your trusted client, save the key on your computer.' },
+  blog: { url: '/og/blog.png', width: 1200, height: 630, alt: 'Health MCP guides: Apple Health + AI, privately.' },
+} satisfies Record<string, OgImage>;
+
+export function pageMeta(path: string, title: string, description: string, image: OgImage = ogImage): Metadata {
   return {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: 'Health MCP', url: path, title: `${title} — Health MCP`, description, images: [ogImage] },
-    twitter: { card: 'summary_large_image', title: `${title} — Health MCP`, description, images: [ogImage.url] },
+    openGraph: { type: 'website', siteName: 'Health MCP', url: path, title: `${title} — Health MCP`, description, images: [image] },
+    twitter: { card: 'summary_large_image', title: `${title} — Health MCP`, description, images: [image.url] },
   };
 }
 

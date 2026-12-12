@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
-import { SITE, pageJsonLd, pageMeta } from '@/lib/seo';
+import { SITE, ogImages, pageJsonLd, pageMeta } from '@/lib/seo';
 import { formatDate, posts } from '@/lib/posts';
 
 
 const description = 'Guides to connecting Apple Health with AI assistants over MCP, privately, plus notes on health data, encryption and setup.';
-export const metadata: Metadata = pageMeta('/blog', 'Blog', description);
+export const metadata: Metadata = pageMeta('/blog', 'Blog', description, ogImages.blog);
 const base = pageJsonLd('/blog', 'Blog', description, 'Blog');
 const jsonLd = { ...base, '@graph': [{ ...base['@graph'][0], blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}/blog/${p.slug}`, datePublished: p.date, dateModified: p.updated ?? p.date })) }, ...base['@graph'].slice(1)] };
 

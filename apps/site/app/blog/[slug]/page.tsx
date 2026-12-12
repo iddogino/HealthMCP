@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { APP_STORE_URL, breadcrumbNode, orgNode, pageMeta, personNode } from '@/lib/seo';
+import { APP_STORE_URL, breadcrumbNode, ogImages, orgNode, pageMeta, personNode } from '@/lib/seo';
 import { formatDate, getPost, posts, renderMarkdown } from '@/lib/posts';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -14,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
-  const meta = pageMeta(`/blog/${post.slug}`, post.title, post.description);
+  const meta = pageMeta(`/blog/${post.slug}`, post.title, post.description, ogImages.blog);
   const images = post.image ? [{ url: post.image, alt: post.imageAlt ?? post.title, width: post.imageWidth, height: post.imageHeight }] : meta.openGraph?.images;
   return { ...meta, openGraph: { ...meta.openGraph, type: 'article', publishedTime: post.date, modifiedTime: post.updated ?? post.date, authors: [post.author], images }, twitter: { ...meta.twitter, images: post.image ? [post.image] : meta.twitter?.images } };
 }
@@ -26,7 +26,7 @@ export default async function BlogPost({ params }: Props) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, dateModified: post.updated ?? post.date, author: post.author === personNode.name ? personNode : { '@type': 'Person', name: post.author }, publisher: { '@id': 'https://healthmcp.cc/#org' }, mainEntityOfPage: url, url, image: post.image ? new URL(post.image, 'https://healthmcp.cc').href : 'https://healthmcp.cc/og.png' },
+      { '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, dateModified: post.updated ?? post.date, author: post.author === personNode.name ? personNode : { '@type': 'Person', name: post.author }, publisher: { '@id': 'https://healthmcp.cc/#org' }, mainEntityOfPage: url, url, image: post.image ? new URL(post.image, 'https://healthmcp.cc').href : `https://healthmcp.cc${ogImages.blog.url}` },
       breadcrumbNode([{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${post.slug}` }]),
       orgNode,
     ],
