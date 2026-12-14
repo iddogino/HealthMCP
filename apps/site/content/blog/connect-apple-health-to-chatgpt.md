@@ -76,6 +76,7 @@ Not eligible for Health, or only need a one-off analysis? Use this. Follow [Appl
 The problem? `export.xml` is often enormous. A few years of history can hit hundreds of megabytes, and iPhone and Apple Watch records overlap. Big files can bump into ChatGPT's upload and context limits. Even when they fit, a model has a hard time reading them reliably. What helps:
 
 - Unzip first and check the file size before you upload.
+- Upload one data type, not the whole archive. Our [Apple Health export guide](/blog/export-apple-health-data) shows how to split it into per-type CSVs.
 - Ask about one metric and one time window at a time.
 - Make ChatGPT show its working (say, "write code to sum steps per day") so you can check the totals.
 
