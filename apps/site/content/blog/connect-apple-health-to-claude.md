@@ -60,7 +60,7 @@ You're just sharing a file here. So it works on any plan, in any country.
 2. Wait while it builds `export.zip`. Inside you'll usually find `export.xml`, plus folders for electrocardiograms and workout routes if you have that data.
 3. Get the file onto your computer and share it with Claude.
 
-**Size is the problem.** A few years of Apple Watch data gets big quickly. One developer [found his 175 MB export too big](https://jesper.dev/i-uploaded-my-apple-health-data-to-claude) to upload. His fix was to have Claude write a parser script that pulled the last 12 months into a CSV, and he worked from that. Even if the file does fit, raw XML burns through most of the context window. You'll get better answers from a trimmed extract (one metric, one date range), or by asking Claude to help you summarize the data first.
+**Size is the problem.** A few years of Apple Watch data gets big quickly. One developer [found his 175 MB export too big](https://jesper.dev/i-uploaded-my-apple-health-data-to-claude) to upload. His fix was to have Claude write a parser script that pulled the last 12 months into a CSV, and he worked from that. Even if the file does fit, raw XML burns through most of the context window. You'll get better answers from a trimmed extract (one metric, one date range), or by asking Claude to help you summarize the data first. Our guide to [exporting Apple Health data](/blog/export-apple-health-data) covers what's inside the zip and how to split it into one CSV per data type.
 
 Also, the export is a **snapshot**. Newer data means another export.
 
