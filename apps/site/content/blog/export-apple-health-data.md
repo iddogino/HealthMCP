@@ -191,7 +191,7 @@ Keep Health in the foreground with the screen on, raise Auto-Lock, make sure you
 
 ### What is export_cda.xml?
 
-It's your data again, in the HL7 Clinical Document Architecture format that medical systems use. For personal analysis, stick with `export.xml`.
+It's your data again, in the HL7 Clinical Document Architecture format that medical systems use. For personal analysis, stick with `export.xml`. Once it's in CSV, our guide to [analyzing Apple Health data with AI](/blog/apple-health-ai) has prompts that avoid the usual double-counting and arithmetic mistakes.
 
 ### Does exporting share my data with anyone?
 

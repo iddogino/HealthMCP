@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Apple Health AI: Analyze Your Health Data with AI (2026)](https://healthmcp.cc/blog/apple-health-ai): Apple Health AI explained: Apple's new AI Health app, ChatGPT and Claude integrations, CSV exports and MCP. Prompts, accuracy limits and privacy.
 - [How to Export Apple Health Data (CSV, Excel, XML)](https://healthmcp.cc/blog/export-apple-health-data): Export Apple Health data from iPhone step by step, see what is inside export.zip, convert it to CSV or Excel, pull out sleep data, and keep the file private.
 - [Is ChatGPT Health HIPAA Compliant? What to Know (2026)](https://healthmcp.cc/blog/is-chatgpt-health-hipaa-compliant): Is ChatGPT Health HIPAA compliant? No. Here's why HIPAA doesn't apply, what OpenAI promises instead, which ChatGPT plans offer a BAA, and settings to check.
 - [Your 2026 Apple Watch Year in Review: How to Get One](https://healthmcp.cc/blog/apple-watch-year-in-review): Apple has no Apple Watch year in review. Build your own 2026 recap from Fitness and Health, recap apps, a CSV export, or AI prompts over your Apple Health data.

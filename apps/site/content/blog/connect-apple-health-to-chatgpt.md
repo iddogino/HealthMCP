@@ -61,7 +61,7 @@ Just ask. If ChatGPT doesn't pick up your data, put **@Health** in the message. 
 @Health What stands out in my heart health trends?
 ```
 
-For a full-year recap (best month, workouts by type, ring streaks), try the prompts in our [Apple Watch year in review guide](/blog/apple-watch-year-in-review).
+For a full-year recap (best month, workouts by type, ring streaks), try the prompts in our [Apple Watch year in review guide](/blog/apple-watch-year-in-review). For sleep, HRV, training load and doctor-visit prompts that work with any assistant, see [how to analyze Apple Health data with AI](/blog/apple-health-ai).
 
 Permissions live in **Settings > Plugins > Health**. Here's a wrinkle. The July launch post said ChatGPT asks before using your data by default. The current Help Center says Health follows your global plugin permission setting, which defaults to "Allow low-risk actions." So go look at the setting yourself. Don't assume either default.
 
