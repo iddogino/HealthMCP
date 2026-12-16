@@ -116,7 +116,7 @@ Short version: you can't export just sleep from the Health app. You export every
 
 Sleep sits in `HKCategoryTypeIdentifierSleepAnalysis` records. Three things catch people out:
 
-- **One row per stage segment, not per night.** Values cover in bed, core, deep, REM and awake. Sleep stages showed up with [watchOS 9](https://www.apple.com/newsroom/2022/06/watchos-9-delivers-new-ways-to-stay-connected-active-and-healthy/) in 2022, so older nights usually only have in bed and asleep.
+- **One row per stage segment, not per night.** Values cover in bed, core, deep, REM and awake. Sleep stages showed up with [watchOS 9](https://www.apple.com/newsroom/2022/06/watchos-9-delivers-new-ways-to-stay-connected-active-and-healthy/) in 2022, so older nights usually only have in bed and asleep. For what each stage means and how accurate the watch is, see [how to track sleep on Apple Watch](/blog/how-to-track-sleep-on-apple-watch).
 - **The value is text.** One R user wiped out every sleep row by casting the value column to numbers ([John Goldin](https://www.johngoldin.com/blog/apple-health-export/2023-02-sleep-export/)).
 - **Overlapping sources.** Watch, iPhone and third-party sleep apps can all write sleep. Pick one `sourceName` per night. Then decide whether a night belongs to the date you fell asleep or the date you woke up.
 
