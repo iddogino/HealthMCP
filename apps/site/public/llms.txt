@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [How Accurate Is Apple Watch Calorie Tracking? The Research](https://healthmcp.cc/blog/how-accurate-is-apple-watch-calorie-tracking): Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
 - [Apple Health AI: Analyze Your Health Data with AI (2026)](https://healthmcp.cc/blog/apple-health-ai): Apple Health AI explained: Apple's new AI Health app, ChatGPT and Claude integrations, CSV exports and MCP. Prompts, accuracy limits and privacy.
 - [How to Track Sleep on Apple Watch (and Read Your Stages)](https://healthmcp.cc/blog/how-to-track-sleep-on-apple-watch): Set up sleep tracking on Apple Watch, then read core, deep and REM, Sleep Score, Vitals and sleep apnea alerts. Includes accuracy data and fixes.
 - [How to Export Apple Health Data (CSV, Excel, XML)](https://healthmcp.cc/blog/export-apple-health-data): Export Apple Health data from iPhone step by step, see what is inside export.zip, convert it to CSV or Excel, pull out sleep data, and keep the file private.
