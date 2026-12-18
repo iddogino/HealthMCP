@@ -2,6 +2,7 @@
 title: Is ChatGPT Health HIPAA Compliant? What to Know (2026)
 description: Is ChatGPT Health HIPAA compliant? No. Here's why HIPAA doesn't apply, what OpenAI promises instead, which ChatGPT plans offer a BAA, and settings to check.
 date: 2026-12-10
+cluster: privacy, assistants
 author: Iddo Gino
 image: /blog/img/is-chatgpt-health-hipaa-compliant.webp
 imageWidth: 1600

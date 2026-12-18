@@ -2,6 +2,7 @@
 title: Private Apple Health MCP: Hosted vs Local vs E2EE
 description: What a private Apple Health MCP protects and what it can't: hosted, local and end-to-end encrypted setups compared by threat model, plus a vendor checklist.
 date: 2026-12-03
+cluster: privacy, assistants
 updated: 2026-12-10
 author: Iddo Gino
 image: /blog/img/private-apple-health-mcp.webp

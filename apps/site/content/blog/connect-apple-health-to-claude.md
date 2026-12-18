@@ -2,6 +2,7 @@
 title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
+cluster: assistants
 updated: 2026-12-09
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp

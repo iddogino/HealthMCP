@@ -2,6 +2,7 @@
 title: ChatGPT Health Not Available in Your Country? (2026)
 description: ChatGPT Health not available in your country? It's US-only as of Dec 2026. Why, the old waitlist, VPN risks, and the options that work in the UK, EU and Canada.
 date: 2026-12-08
+cluster: assistants
 author: Iddo Gino
 image: /blog/img/chatgpt-health-not-available.webp
 imageWidth: 1600
