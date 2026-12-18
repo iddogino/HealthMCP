@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { APP_STORE_URL, breadcrumbNode, ogImages, orgNode, pageMeta, personNode } from '@/lib/seo';
-import { formatDate, getPost, posts, renderMarkdown } from '@/lib/posts';
+import { formatDate, getPost, posts, relatedPosts, renderMarkdown } from '@/lib/posts';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,6 +23,7 @@ export default async function BlogPost({ params }: Props) {
   const post = getPost((await params).slug);
   if (!post) notFound();
   const url = `https://healthmcp.cc/blog/${post.slug}`;
+  const related = relatedPosts(post);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -39,5 +40,6 @@ export default async function BlogPost({ params }: Props) {
     {post.image ? <img className="article-hero" src={post.image} alt={post.imageAlt ?? ''} width={post.imageWidth} height={post.imageHeight} fetchPriority="high" /> : null}
     <div className="article-body" dangerouslySetInnerHTML={{ __html: renderMarkdown(post.body) }} />
     <aside className="article-cta"><strong>Bring Apple Health to your assistant, privately.</strong><p>Health MCP encrypts your data on your iPhone with a key only you hold. Free on the App Store.</p><a className="cta" href={APP_STORE_URL}>Get Health MCP</a> <a className="text-link" href="/connect">Setup guide</a></aside>
+    {related.length > 0 ? <nav className="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">Related guides</h2><ul>{related.map((p) => <li key={p.slug}><a href={`/blog/${p.slug}`}>{p.title}</a><p>{p.description}</p></li>)}</ul></nav> : null}
   </main>;
 }

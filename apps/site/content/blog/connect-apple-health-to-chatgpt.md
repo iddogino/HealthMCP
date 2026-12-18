@@ -2,6 +2,7 @@
 title: How to Connect Apple Health to ChatGPT (2026)
 description: ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 date: 2026-12-07
+cluster: assistants
 updated: 2026-12-10
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-chatgpt.webp

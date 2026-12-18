@@ -2,6 +2,7 @@
 title: Apple Health AI: Analyze Your Health Data with AI (2026)
 description: Apple Health AI explained: Apple's new AI Health app, ChatGPT and Claude integrations, CSV exports and MCP. Prompts, accuracy limits and privacy.
 date: 2026-12-16
+cluster: assistants
 author: Iddo Gino
 image: /blog/img/apple-health-ai.webp
 imageWidth: 1600

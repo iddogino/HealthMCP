@@ -2,6 +2,7 @@
 title: How to Track Sleep on Apple Watch (and Read Your Stages)
 description: Set up sleep tracking on Apple Watch, then read core, deep and REM, Sleep Score, Vitals and sleep apnea alerts. Includes accuracy data and fixes.
 date: 2026-12-16
+cluster: watch-data
 author: Iddo Gino
 image: /blog/img/how-to-track-sleep-on-apple-watch.webp
 imageWidth: 1600

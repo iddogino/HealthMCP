@@ -2,6 +2,7 @@
 title: How Accurate Is Apple Watch Calorie Tracking? The Research
 description: Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
 date: 2026-12-17
+cluster: watch-data
 author: Iddo Gino
 image: /blog/img/how-accurate-is-apple-watch-calorie-tracking.webp
 imageWidth: 1600

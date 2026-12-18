@@ -2,6 +2,7 @@
 title: How to Export Apple Health Data (CSV, Excel, XML)
 description: Export Apple Health data from iPhone step by step, see what is inside export.zip, convert it to CSV or Excel, pull out sleep data, and keep the file private.
 date: 2026-12-14
+cluster: watch-data
 author: Iddo Gino
 image: /blog/img/export-apple-health-data.webp
 imageWidth: 1600

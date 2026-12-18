@@ -2,6 +2,7 @@
 title: Your 2026 Apple Watch Year in Review: How to Get One
 description: Apple has no Apple Watch year in review. Build your own 2026 recap from Fitness and Health, recap apps, a CSV export, or AI prompts over your Apple Health data.
 date: 2026-12-09
+cluster: watch-data
 author: Iddo Gino
 image: /blog/img/apple-watch-year-in-review.webp
 imageWidth: 1600

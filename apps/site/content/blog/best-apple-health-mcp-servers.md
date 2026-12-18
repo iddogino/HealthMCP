@@ -2,6 +2,7 @@
 title: Best Apple Health MCP Servers (Honest Comparison, 2026)
 description: Compare Apple Health MCP servers by architecture: local export parsers, hosted relays, and E2E-encrypted relays. See who can read your data, price, and clients.
 date: 2026-12-02
+cluster: privacy, assistants
 updated: 2026-12-07
 author: Iddo Gino
 image: /blog/img/best-apple-health-mcp-servers.webp
