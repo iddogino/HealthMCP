@@ -15,7 +15,7 @@ There are three ways to get your Apple Health data into Claude. Anthropic now sh
 
 ## Why there's no simple "Apple Health API" for Claude
 
-Health data lives on the device. That's by design. Apple's [HealthKit privacy documentation](https://developer.apple.com/documentation/healthkit/protecting-user-privacy) says "the user's device stores all HealthKit data locally," and users grant or deny permission per app, per data type. Claude has no cloud endpoint to call. That leaves every Claude Apple Health integration needing one of two things: an iPhone app that reads HealthKit on your behalf, or a file you export yourself.
+Health data lives on the device. That's by design. Apple's [HealthKit privacy documentation](https://developer.apple.com/documentation/healthkit/protecting-user-privacy) says "the user's device stores all HealthKit data locally," and users grant or deny permission per app, per data type. Claude has no cloud endpoint to call, because Apple doesn't offer one ([why there's no Apple Health web API](/blog/apple-health-api)). That leaves every Claude Apple Health integration needing one of two things: an iPhone app that reads HealthKit on your behalf, or a file you export yourself.
 
 ## Option 1: Claude's built-in Apple Health integration (iPhone)
 
