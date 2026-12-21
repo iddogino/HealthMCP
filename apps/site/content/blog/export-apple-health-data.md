@@ -109,7 +109,7 @@ Want dashboards over time? [apple-health-grafana](https://github.com/k0rventen/a
 
 ### Option 3: An app that reads HealthKit directly
 
-Third-party apps go through Apple's HealthKit API. You grant read permission per data type, and you can limit an app to a recent window of data instead of your full history ([Apple developer docs](https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data)). Several App Store export apps build on this to offer date and type filters plus CSV or JSON output, often behind paid tiers. Check current features and pricing in the App Store before buying. And read the privacy label.
+Third-party apps go through Apple's HealthKit API (our [Apple Health API guide](/blog/apple-health-api) covers how it works and the other ways to get data off the phone). You grant read permission per data type, and you can limit an app to a recent window of data instead of your full history ([Apple developer docs](https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data)). Several App Store export apps build on this to offer date and type filters plus CSV or JSON output, often behind paid tiers. Check current features and pricing in the App Store before buying. And read the privacy label.
 
 ## How to export sleep data from Apple Health
 

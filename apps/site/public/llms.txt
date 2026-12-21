@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Is There an Apple Health API? How to Access HealthKit Data](https://healthmcp.cc/blog/apple-health-api): Is there an Apple Health API? No web or REST API exists. Here's how HealthKit works and 5 practical ways to get your Apple Health data off the iPhone.
 - [How Accurate Is Apple Watch Calorie Tracking? The Research](https://healthmcp.cc/blog/how-accurate-is-apple-watch-calorie-tracking): Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
 - [Apple Health AI: Analyze Your Health Data with AI (2026)](https://healthmcp.cc/blog/apple-health-ai): Apple Health AI explained: Apple's new AI Health app, ChatGPT and Claude integrations, CSV exports and MCP. Prompts, accuracy limits and privacy.
 - [How to Track Sleep on Apple Watch (and Read Your Stages)](https://healthmcp.cc/blog/how-to-track-sleep-on-apple-watch): Set up sleep tracking on Apple Watch, then read core, deep and REM, Sleep Score, Vitals and sleep apnea alerts. Includes accuracy data and fixes.
