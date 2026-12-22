@@ -125,7 +125,7 @@ AI assistants miscount. It happens most when they're summing millions of raw sam
 
 - **Activity:** total steps, best month, active days, longest ring streak, total exercise minutes
 - **Workouts:** count and hours by type, total running, cycling and swimming distance, longest session, personal records from Awards
-- **Heart and fitness:** resting heart rate in January vs December, cardio fitness (VO2 max) trend, HRV trend if you wear the watch overnight
+- **Heart and fitness:** resting heart rate in January vs December, [cardio fitness (VO2 max)](/blog/apple-watch-vo2-max) trend, HRV trend if you wear the watch overnight
 - **Sleep:** average duration by month, consistency, nights with missing data
 - **Body:** weight or other measurements, if you log them
 - **Next year:** one goal per category, plus January's ["Ring in the New Year"](https://www.apple.com/newsroom/2026/01/stay-active-in-the-new-year-with-apple-watch/) award if Apple runs it again (in 2026 you earned it by closing all three rings seven days in a row in January)
