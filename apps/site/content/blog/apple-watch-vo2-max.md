@@ -127,7 +127,7 @@ Single readings are noisy, so the value is in the trend. The Health app's 6M and
 
 - "Plot my VO2 max for the last 12 months with a 30-day rolling average. Where are the sustained changes?"
 - "Did my VO2 max change after I started running three times a week in March?"
-- "Compare my VO2 max trend with my resting heart rate and HRV over the same period."
+- "Compare my VO2 max trend with my resting heart rate and HRV over the same period." (Our [Apple Watch HRV guide](/blog/apple-watch-hrv) explains why HRV needs the same trend-first reading.)
 - "Which workouts produced VO2 max readings, and were any done in heat or while carrying weight?"
 
 You can get the raw values two ways. One is Apple's full export: VO2 max readings appear in `export.xml` as `HKQuantityTypeIdentifierVO2Max` records (our [export guide](/blog/export-apple-health-data) walks through it, and the free [CSV converter](/tools/apple-health-export-to-csv) turns it into spreadsheets). The other is to give an AI assistant live access. Our guide to [using AI to analyze Apple Health data](/blog/apple-health-ai) covers the options and their limits, and the same caveats apply here: ask the model to compute with code, and remind it the number is an estimate.

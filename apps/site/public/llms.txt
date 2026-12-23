@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Apple Watch HRV: What It Measures and How to Read It](https://healthmcp.cc/blog/apple-watch-hrv): Apple Watch measures HRV as SDNN from short readings while you're still. What that means, typical values, how accurate it is, and how to read the trend.
 - [Apple Watch VO2 Max: How Accurate Is Cardio Fitness?](https://healthmcp.cc/blog/apple-watch-vo2-max): How Apple Watch estimates VO2 max, what the validation studies found (it tends to read low), what skews it, and how to get a better Cardio Fitness reading.
 - [Is There an Apple Health API? How to Access HealthKit Data](https://healthmcp.cc/blog/apple-health-api): Is there an Apple Health API? No web or REST API exists. Here's how HealthKit works and 5 practical ways to get your Apple Health data off the iPhone.
 - [How Accurate Is Apple Watch Calorie Tracking? The Research](https://healthmcp.cc/blog/how-accurate-is-apple-watch-calorie-tracking): Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
