@@ -110,7 +110,7 @@ How much sleep should the duration part push you toward? The American Academy of
 
 ### Vitals
 
-The Vitals app learns your typical overnight range for heart rate, respiratory rate, wrist temperature, blood oxygen and sleep duration. If several metrics fall outside that range on the same night, you get a notification in the morning with possible causes like illness, alcohol, medication or elevation. Per [Apple](https://support.apple.com/en-us/120142), it needs Track Sleep with Apple Watch and Sleep Focus turned on, plus 7 nights of wear to set your baseline. On Series 12 and Ultra 4, heart rate variability replaces sleep duration, and there's a daytime view for resting heart rate and HRV.
+The Vitals app learns your typical overnight range for heart rate, respiratory rate, wrist temperature, blood oxygen and sleep duration. If several metrics fall outside that range on the same night, you get a notification in the morning with possible causes like illness, alcohol, medication or elevation. Per [Apple](https://support.apple.com/en-us/120142), it needs Track Sleep with Apple Watch and Sleep Focus turned on, plus 7 nights of wear to set your baseline. On Series 12 and Ultra 4, [heart rate variability](/blog/apple-watch-hrv) replaces sleep duration, and there's a daytime view for resting heart rate and HRV.
 
 Model notes: wrist temperature needs Series 8 or later or an Ultra. Blood oxygen isn't available on Apple Watch SE, or in Vitals on U.S. watches bought on or after January 18, 2024 with part numbers ending in LW/A or LS/A.
 
