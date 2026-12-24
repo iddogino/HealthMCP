@@ -3,7 +3,7 @@ title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
 cluster: assistants
-updated: 2026-12-09
+updated: 2026-12-24
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
 imageWidth: 1024
@@ -30,7 +30,7 @@ Here's what Anthropic's help article [Use Claude with iOS apps](https://support.
 - **Read-only**: "Claude can read health data but cannot write or modify entries in Apple Health."
 - The Claude iOS app, which [supports iOS 18.0 and later](https://support.claude.com/en/articles/9266462-install-claude-for-ios)
 
-Does it work on iPad? Anthropic doesn't say. Nothing suggests it reaches Claude Desktop or claude.ai on the web either. Think of it as an iPhone feature.
+Does it work on iPad? Anthropic doesn't say. Nothing suggests it reaches Claude Desktop or claude.ai on the web either. Think of it as an iPhone feature. For what the beta leaves out and how your data is handled, see [Claude's health beta: requirements, limits and alternatives](/blog/claude-health-beta).
 
 ### What Claude can read
 
@@ -45,7 +45,7 @@ There's no setup screen. You just ask.
 3. The standard iOS Health permission sheet opens. Choose exactly which data types to share.
 4. Claude reads the data it needs and answers.
 
-Want to change or revoke access later? Go to **Settings > Health > Data Access & Devices > Claude**.
+Want to change or revoke access later? Go to **Settings > Apps > Health > Data Access & Devices > Claude**.
 
 ### If the option doesn't appear
 
@@ -166,7 +166,7 @@ A few limits worth knowing before you start. The client runs locally, so you can
 |---|---|---|---|---|
 | **Data freshness** | Live from your phone | Snapshot | Snapshot, re-export to refresh | Ongoing sync, subject to iOS background limits |
 | **Claude surfaces** | iPhone app | Any | Claude Desktop, Claude Code | Claude Desktop, Claude Code |
-| **Plan / region** | Pro, Max, Ultra; US only | Any | Any | Any |
+| **Plan / region** | Pro, Max, Ultra; US only | Any | Any in Claude Desktop; Claude Code needs a paid plan or Console account | Any in Claude Desktop; Claude Code needs a paid plan or Console account |
 | **Privacy** | Shared with Anthropic under its health policy | Whole file goes to Anthropic | File stays local; query results go to Anthropic | Encrypted in transit and storage with your key; decrypted results go to Anthropic |
 | **Setup effort** | Lowest | Low, but large files are awkward | Moderate (terminal, config file) | Moderate (iPhone app, Node 22+, config) |
 
@@ -194,7 +194,7 @@ Yes. If you're in the US on a Pro, Max or Ultra plan, the Claude iPhone app can 
 
 ### Can I connect Apple Health to Claude on the free plan or outside the US?
 
-Not with the native feature. Manual exports and local MCP servers in Claude Desktop or Claude Code work regardless of plan or region. ChatGPT's built-in Health is US-only too; see [your options when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available).
+Not with the native feature. Manual exports work on any plan, and so do local MCP servers in Claude Desktop. Claude Code needs a paid plan or an Anthropic Console account. ChatGPT's built-in Health is US-only too; see [your options when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available).
 
 ### Does it work in Claude Desktop or claude.ai on the web?
 
@@ -206,7 +206,7 @@ No. The native integration is read-only. Health MCP is too.
 
 ### How do I revoke Claude's access?
 
-On iPhone: Settings > Health > Data Access & Devices > Claude. For an MCP server, delete its entry from your config (or run `claude mcp remove <name>` in Claude Code) and restart.
+On iPhone: Settings > Apps > Health > Data Access & Devices > Claude. For an MCP server, delete its entry from your config (or run `claude mcp remove <name>` in Claude Code) and restart.
 
 ### Does Anthropic train on my health data?
 
