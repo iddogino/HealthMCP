@@ -97,7 +97,7 @@ The catch: it's a one-off snapshot. Nothing syncs. Next month you export again.
 
 ### Option 2: Claude's built-in health integration
 
-Also U.S.-only. From Anthropic's [help center](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps): "Health features are currently in beta, require a Pro, Max, or Ultra plan, and are available in the US only." Switching to Claude doesn't get you around the location limit on its own.
+Also U.S.-only. From Anthropic's [help center](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps): "Health features are currently in beta, require a Pro, Max, or Ultra plan, and are available in the US only." Switching to Claude doesn't get you around the location limit on its own. Our breakdown of [Claude's health beta](/blog/claude-health-beta) covers its requirements, gaps and alternatives.
 
 ### Option 3: Custom MCP connectors in ChatGPT (check your plan)
 
