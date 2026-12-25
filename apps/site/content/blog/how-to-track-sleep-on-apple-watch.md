@@ -2,6 +2,7 @@
 title: How to Track Sleep on Apple Watch (and Read Your Stages)
 description: Set up sleep tracking on Apple Watch, then read core, deep and REM, Sleep Score, Vitals and sleep apnea alerts. Includes accuracy data and fixes.
 date: 2026-12-16
+updated: 2026-12-25
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/how-to-track-sleep-on-apple-watch.webp
@@ -126,13 +127,28 @@ The newest watches add a [Readiness](https://support.apple.com/guide/watch/readi
 
 ## How accurate is Apple Watch sleep tracking?
 
-Short answer: very good at telling sleep from wake, decent at stages, and weakest on deep sleep.
+Short answer: very good at detecting sleep, less good at noticing when you're awake, decent at stages, and weakest on deep sleep.
 
 **Apple's own numbers.** Apple tested its 2022 algorithm on 299 nights from 166 people who also wore polysomnography (PSG) sensors, the sleep-lab standard. The watch correctly labeled a median 97.9% of sleep epochs as sleep, but only 75% of awake epochs as awake. The most common stage error was deep sleep labeled as Core: 38% of true Deep epochs ended up as Core, and only 62% were labeled Deep.
 
 The 2025 update for watchOS 26 targeted that "quiet wake" problem. On the same validation set, correct Wake labels rose from 70% to 79%, specificity rose to 78.9%, sensitivity dipped slightly to 96.8%, and overall agreement (kappa) went from 0.63 to 0.68. In a separate group of patients undergoing clinical sleep studies, kappa for the new model was 0.66.
 
-**A third-party study.** A [2024 study in *Sensors*](https://www.mdpi.com/1424-8220/24/20/6532) ran one night of PSG on healthy adults wearing an Apple Watch Series 8, an Oura Ring and a Fitbit (the watch recorded usable data for 29 of the 35). The Apple Watch caught 97% of sleep but underestimated deep sleep by 43 minutes and overestimated light sleep by 45. All three devices were close to PSG on total sleep. Oura funded the study, it used the pre-2025 algorithm, and it was one night with healthy sleepers, so treat it as one data point.
+**Oura-funded study, 2024.** A [2024 study in *Sensors*](https://www.mdpi.com/1424-8220/24/20/6532) ran one night of PSG on healthy adults wearing an Apple Watch Series 8, an Oura Ring and a Fitbit (the watch recorded usable data for 29 of the 35). The Apple Watch caught 97% of sleep but underestimated deep sleep by 43 minutes and overestimated light sleep by 45. All three devices were close to PSG on total sleep. Oura funded the study, it used the pre-2025 algorithm, and it was one night with healthy sleepers, so treat it as one data point.
+
+**Six wearables compared, 2025.** A Belgian team tested six wrist devices against PSG in [*Sleep Advances*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12038347/) (Schyvens et al.), with 62 adults who each wore two to four of them for a night. The Apple Watch Series 8 agreed best with the lab, though "best" was still only moderate:
+
+| Device | Agreement with PSG (kappa) | Awake time correctly spotted |
+|---|---|---|
+| Apple Watch Series 8 | 0.53 | 52% |
+| Fitbit Sense | 0.42 | 49% |
+| Fitbit Charge 5 | 0.41 | 48% |
+| WHOOP 4.0 | 0.37 | 40% |
+| Withings ScanWatch | 0.22 | 31% |
+| Garmin Vivosmart 4 | 0.21 | 29% |
+
+A kappa of 1 is perfect agreement, and trained human scorers reach about 0.75 with each other. The watch overestimated total sleep by about 20 minutes and undercounted deep sleep by 25, catching only 51% of true deep sleep. WHOOP caught 70% of it but overcounted deep sleep overall. The caveats: only 20 Apple Watch nights were usable (another 15 were missing or incomplete), most participants were men, and more than half had some degree of sleep apnea, which tended to lower agreement. The paper also came out before the watchOS 26 retrain.
+
+**All brands pooled, 2026.** A meta-analysis published December 17 in the [*Journal of Sleep Research*](https://doi.org/10.1111/jsr.70546) (Choe et al.) combined 20 studies of consumer wearables, not only Apple Watch. The devices picked up about 57% of true deep sleep and 62% of true REM. They rarely made the opposite mistake: about 90% of the time that wasn't deep sleep was correctly labeled as something else, and the same goes for REM. The authors advise caution in reading one night's stages for an individual.
 
 What this means in practice:
 
@@ -173,7 +189,7 @@ Disclosure: we make Health MCP. It's a free iOS app (iOS 18+) that syncs Apple H
 
 ### Why is my deep sleep so low on Apple Watch?
 
-It may not be. In Apple's validation data, the 2022 algorithm labeled 38% of true deep sleep as Core, and a 2024 Oura-funded study found the watch under-counted deep sleep by 43 minutes. Watch the trend over weeks, not one night.
+It may not be. In Apple's validation data, the 2022 algorithm labeled 38% of true deep sleep as Core, a 2024 Oura-funded study found the watch under-counted deep sleep by 43 minutes, and a 2025 six-device study put the gap at 25. Watch the trend over weeks, not one night.
 
 ### What's a good Sleep Score?
 

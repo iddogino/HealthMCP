@@ -2,6 +2,7 @@
 title: How Accurate Is Apple Watch Calorie Tracking? The Research
 description: Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
 date: 2026-12-17
+updated: 2026-12-25
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/how-accurate-is-apple-watch-calorie-tracking.webp
@@ -10,7 +11,7 @@ imageHeight: 1000
 imageAlt: Close-up of an Apple Watch Series 8 in midnight aluminum with a black sport band, showing an analog watch face with complications
 ---
 
-Apple Watch calorie numbers are estimates, and fairly rough ones. A 2025 meta-analysis of 56 validation studies found an average error of about 28% for energy expenditure, compared with about 4% for heart rate. In a well-known Stanford study, none of seven wrist devices got calorie error below 20%, even though the authors rated the Apple Watch's overall error the lowest. So the numbers are good for spotting trends in your own activity. They aren't precise enough to count calories to the last hundred.
+Apple Watch calorie numbers are estimates, and fairly rough ones. A 2025 meta-analysis of 56 validation studies found an average error of about 28% for energy expenditure, compared with about 4% for heart rate. In a well-known Stanford study, none of seven wrist devices got calorie error below 20%, even though the authors rated the Apple Watch's overall error the lowest. A 2026 cycling test of a Series 8 found 36%. So the numbers are good for spotting trends in your own activity. They aren't precise enough to count calories to the last hundred.
 
 Below: what active, resting and total calories mean, how the watch estimates them, what the studies found, and the settings that make your numbers less wrong.
 
@@ -46,7 +47,7 @@ If you have no Apple Watch, your iPhone still estimates active calories from its
 
 ## What the research says about Apple Watch calorie accuracy
 
-Three sources matter most. All compare the watch's calorie estimates against lab reference measures, usually indirect calorimetry.
+Five sources matter most, from the most quoted to the newest. All compare the watch's calorie estimates against lab reference measures, usually indirect calorimetry.
 
 ### Stanford, 2017: no device got under 20%
 
@@ -72,6 +73,27 @@ The broadest review so far is a living systematic review by Rory Lambe and colle
 
 One caveat cuts the other way: five of those eight studies tested a Series 2 or older, and most participants were young, active adults. Few published studies test the newest watches, so today's models may well do better than the evidence shows. Nobody has shown how much better.
 
+### PLOS One, 2026: error grows with body fat
+
+A July 2026 study in [PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353261) (Kostrna et al.) put four brands on the same people at the same time. Fifty-eight Hispanic adults, 23 years old on average, rode a recumbent bike for 10 minutes of alternating moderate and hard intervals, with 5 minutes of rest on each side. A portable metabolic analyzer measured what they really burned.
+
+| Watch | Usable sessions | Average bias | Average error (absolute) |
+|---|---|---|---|
+| Apple Watch Series 8 | 52 | +22 kcal | 36% |
+| Fitbit Sense 2 | 44 | +3 kcal* | 32%* |
+| Samsung Galaxy Watch 5 | 50 | +57 kcal | 66% |
+| Garmin Forerunner 955 | 51 | +69 kcal | 78% |
+
+*\*After the authors removed seven implausible Fitbit readings. With those left in, Fitbit's average bias jumps to about 129 kcal, the largest of the four.*
+
+The Apple Watch had the smallest bias of the three watches that clearly overestimated. It was still off by more than a third on average.
+
+The more useful finding is who gets the worst numbers. Error rose with body fat percentage on all four brands, though less steeply on the Apple Watch than on Garmin. Skin tone made no measurable difference, but the study covered only the middle of the scale (Fitzpatrick types III to V) and just four people with type V, so the authors urge caution on that point. This was also one short bike session, with the rest periods counted in, so don't assume the same percentages for a run or a full day.
+
+### World Physiotherapy Congress, 2025: about 14% on a treadmill
+
+A smaller study gives a kinder number. [Lambe and colleagues](https://world.physio/congress-proceeding/accuracy-apple-watch-measuring-vo2max-heart-rate-and-energy-expenditure) had 30 recreationally active adults do a maximal treadmill test. The watch's calorie error averaged about 14%, or 24.5 kcal. Individual results still spread widely: the study's 95% limits of agreement ran from about 53 kcal on one side of the lab value to 68 on the other. It's a conference abstract, not a full paper, and it doesn't name the watch model, so give it less weight than the studies above.
+
 ### What a 28% average error means in practice
 
 An average error of 28% doesn't mean every reading is 28% off. Some will be close, others further out. As a rough illustration, if the true burn for a workout were 500 calories, a 28% miss would put the reading at about 360 or 640.
@@ -87,7 +109,7 @@ Heart rate is measured directly by the optical sensor. Calories are a prediction
 - **Heart rate rises for reasons that burn few extra calories**, like heat, stress or caffeine. The watch sees a faster pulse and has to guess why.
 - **Fitness changes the relationship.** A fit person does the same work at a lower heart rate, and the model's correction relies on other estimates.
 - **Wrist motion doesn't always match effort.** Cycling, pushing a stroller or lifting can mean lots of work with little arm swing. Apple's own tips mention the stroller case.
-- **Body composition isn't in the model.** Height, weight, sex and age don't say how much of you is muscle.
+- **Body composition isn't among the inputs Apple lists.** Height, weight, sex and age don't say how much of you is muscle. In the 2026 PLOS One study, error climbed with body fat percentage on every brand tested.
 
 ## How to make Apple Watch calorie tracking more accurate
 
@@ -164,6 +186,6 @@ Total calories is active calories plus resting calories for the same period. You
 
 ### Is Apple Watch more accurate than Fitbit or Garmin for calories?
 
-In the 2017 Stanford study, the authors rated the Apple Watch's overall error the lowest of the seven devices, but the Fitbit Surge had the lowest median calorie error (27.4%), and no device got below 20%. There's no recent head-to-head of current models large enough to say which brand is more accurate today, so the safer assumption is that all wrist wearables share the same basic limits.
+In the 2017 Stanford study, the authors rated the Apple Watch's overall error the lowest of the seven devices, but the Fitbit Surge had the lowest median calorie error (27.4%), and no device got below 20%. In a 2026 cycling study, the Apple Watch Series 8 averaged 36% error, against 78% for a Garmin Forerunner 955 and 66% for a Samsung Galaxy Watch 5. A Fitbit Sense 2 came in at 32%, but only after seven implausible readings were thrown out. Both tests used watches that have since been replaced, and the newer one covered a single short bike ride, so neither settles which brand is best today.
 
 *Hero photo: "Apple Watch Series 8 Midnight Aluminium Case" by Terminator216, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_8_Midnight_Aluminium_Case.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped.*
