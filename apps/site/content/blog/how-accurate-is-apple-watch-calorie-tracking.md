@@ -2,7 +2,7 @@
 title: How Accurate Is Apple Watch Calorie Tracking? The Research
 description: Studies put Apple Watch calorie error at about 28% on average, far worse than heart rate. What that means, active vs total calories, and how to improve it.
 date: 2026-12-17
-updated: 2026-12-25
+updated: 2026-12-26
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/how-accurate-is-apple-watch-calorie-tracking.webp
@@ -77,16 +77,18 @@ One caveat cuts the other way: five of those eight studies tested a Series 2 or 
 
 A July 2026 study in [PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353261) (Kostrna et al.) put four brands on the same people at the same time. Fifty-eight Hispanic adults, 23 years old on average, rode a recumbent bike for 10 minutes of alternating moderate and hard intervals, with 5 minutes of rest on each side. A portable metabolic analyzer measured what they really burned.
 
-| Watch | Usable sessions | Average bias | Average error (absolute) |
-|---|---|---|---|
-| Apple Watch Series 8 | 52 | +22 kcal | 36% |
-| Fitbit Sense 2 | 44 | +3 kcal* | 32%* |
-| Samsung Galaxy Watch 5 | 50 | +57 kcal | 66% |
-| Garmin Forerunner 955 | 51 | +69 kcal | 78% |
+| Watch | Usable sessions | Average bias | Average error (absolute) | Median error (absolute) |
+|---|---|---|---|---|
+| Apple Watch Series 8 | 52 | +22 kcal | 36% | 27% |
+| Fitbit Sense 2 | 44 | +3 kcal* | 32%* | 23%* |
+| Samsung Galaxy Watch 5 | 50 | +57 kcal | 66% | 50% |
+| Garmin Forerunner 955 | 51 | +69 kcal | 78% | 65% |
 
 *\*After the authors removed seven implausible Fitbit readings. With those left in, Fitbit's average bias jumps to about 129 kcal, the largest of the four.*
 
-The Apple Watch had the smallest bias of the three watches that clearly overestimated. It was still off by more than a third on average.
+The Apple Watch had the smallest bias of the three watches that clearly overestimated. It was still off by more than a third on average. The median is lower because the worst sessions pull the average up: in half of the Apple Watch sessions, the error was about 27% or less.
+
+You may have seen this study reported as a 15 to 25% error. That range comes from a sentence in the paper describing the median errors, but it doesn't match the [authors' own results file](https://osf.io/e745u/), which puts the medians between 23% and 65%. We recalculated them from the raw data posted there and got the same numbers as the file, so those are the ones in the table.
 
 The more useful finding is who gets the worst numbers. Error rose with body fat percentage on all four brands, though less steeply on the Apple Watch than on Garmin. Skin tone made no measurable difference, but the study covered only the middle of the scale (Fitzpatrick types III to V) and just four people with type V, so the authors urge caution on that point. This was also one short bike session, with the rest periods counted in, so don't assume the same percentages for a run or a full day.
 
