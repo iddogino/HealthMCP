@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Apple Health on Mac: 6 Ways to View Your Data (2026)](https://healthmcp.cc/blog/apple-health-on-mac): There is no Apple Health app for Mac. Here are six ways to see your Health data on one: iPhone Mirroring, widgets, export, Mac apps, iPad and AI.
 - [Claude Health Beta: Requirements, Limits, Alternatives](https://healthmcp.cc/blog/claude-health-beta): Claude's health beta reads Apple Health on iPhone for US Pro, Max and Ultra users. What it can and can't see, how your data is handled, and what else works.
 - [Apple Watch HRV: What It Measures and How to Read It](https://healthmcp.cc/blog/apple-watch-hrv): Apple Watch measures HRV as SDNN from short readings while you're still. What that means, typical values, how accurate it is, and how to read the trend.
 - [Apple Watch VO2 Max: How Accurate Is Cardio Fitness?](https://healthmcp.cc/blog/apple-watch-vo2-max): How Apple Watch estimates VO2 max, what the validation studies found (it tends to read low), what skews it, and how to get a better Cardio Fitness reading.
