@@ -2,6 +2,7 @@
 title: How to Export Apple Health Data (CSV, Excel, XML)
 description: Export Apple Health data from iPhone step by step, see what is inside export.zip, convert it to CSV or Excel, pull out sleep data, and keep the file private.
 date: 2026-12-14
+updated: 2026-12-28
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/export-apple-health-data.webp
@@ -10,14 +11,14 @@ imageHeight: 1000
 imageAlt: Apple Watch resting on an iPhone, the devices whose Apple Health data you export as export.zip
 ---
 
-To export Apple Health data, open the Health app on your iPhone, tap **Summary**, tap your picture or initials, then tap **Export All Health Data** and pick where to send it. You'll get one file, `export.zip`, containing the Health data on the device in XML format. Not CSV. You can't choose a date range or a data type either. And it's a copy, so nothing gets deleted from your phone. Below: what's in the archive, how to get it into a spreadsheet, how to pull out sleep or heart rate data, and how to handle the file safely.
+To export Apple Health data, open the Health app on your iPhone, tap **Summary** (**Browse** in the redesigned iOS 27.3 app), tap your picture or initials, then tap **Export All Health Data** and pick where to send it. You'll get one file, `export.zip`, containing the Health data on the device in XML format. Not CSV. You can't choose a date range or a data type either. And it's a copy, so nothing gets deleted from your phone. Below: what's in the archive, how to get it into a spreadsheet, how to pull out sleep or heart rate data, and how to handle the file safely.
 
 ## How to export Apple Health data on iPhone
 
 There's exactly one built-in export, and Apple documents it in the [iPhone User Guide](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios):
 
 1. Open the **Health** app on your iPhone.
-2. Tap **Summary**, then tap your picture or initials (top right).
+2. Tap **Summary**, then tap your picture or initials (top right). No Summary tab? On iPhones with Apple Intelligence, iOS 27.3 [moved your profile to **Browse**](https://support.apple.com/en-us/104997), so tap that instead.
 3. Tap **Export All Health Data** (confirm with **Export** if asked), then pick a sharing method.
 
 Apple's own description is a single line: "You can export all of your health and fitness data from Health in XML format, which is a common format for sharing data between apps." Per the [Health privacy page](https://www.apple.com/legal/privacy/data/en/health-app/), the export is "a copy of your Health app data available on your device." On iPad you'll find the same option in iPadOS 17 and later, the release that [brought the Health app to iPad](https://www.apple.com/newsroom/2023/06/apple-provides-powerful-insights-into-new-areas-of-health/) ([iPad guide](https://support.apple.com/guide/ipad/share-your-health-data-ipade9e6b160/ipados)). Those are the only devices Apple documents the export for. There's no Mac or iCloud.com version of it in Apple's guides.
@@ -184,7 +185,7 @@ Not from the Health app. It's all or nothing. Filter afterward, use the Shortcut
 
 ### Can I export Apple Health data from a Mac or iCloud?
 
-Apple only documents the export on iPhone (and iPad on iPadOS 17+). iCloud sync and encrypted computer backups do preserve Health data. They just aren't readable exports.
+Apple only documents the export on iPhone (and iPad on iPadOS 17+). iCloud sync and encrypted computer backups do preserve Health data. They just aren't readable exports. For ways to see the data on a bigger screen, see [Apple Health on Mac](/blog/apple-health-on-mac).
 
 ### Why does my export say "Could not export data" or get stuck?
 

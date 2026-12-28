@@ -194,7 +194,7 @@ No. Only a native app on the device can read HealthKit. A web app needs a compan
 No. A denied type looks identical to a type with no data.
 
 **Does HealthKit work on Mac or iPad?**
-iPad gets its own store starting with iPadOS 17. On Mac the framework compiles, but there's no store, so `isHealthDataAvailable()` returns false.
+iPad gets its own store starting with iPadOS 17. On Mac the framework compiles, but there's no store, so `isHealthDataAvailable()` returns false. Our guide to [viewing Apple Health data on a Mac](/blog/apple-health-on-mac) covers the workarounds.
 
 **Can HealthKit read medical records?**
 Yes. Apps can read FHIR clinical records from supported institutions via [Health Records](https://developer.apple.com/documentation/healthkit/accessing-health-records). It's read-only and needs its own capability and permission.
