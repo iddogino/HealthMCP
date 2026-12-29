@@ -85,7 +85,7 @@ Drop `export.zip` or `export.xml` into our free [Apple Health export to CSV conv
 All of it runs as JavaScript in your browser tab. Nothing gets uploaded. Before opening the files in Excel, two gotchas:
 
 1. Excel caps out at **1,048,576 rows per sheet** ([Microsoft](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)). Years of heart rate samples can blow past that. Filter by date first, or reach for Python, R or Numbers on the biggest files.
-2. Steps and distance often get recorded by both iPhone and Apple Watch. Sum every row and you double-count. Filter `sourceName` down to one device before totaling anything.
+2. Steps and distance often get recorded by both iPhone and Apple Watch. Sum every row and you double-count ([how Health merges steps from both devices](/blog/how-to-track-steps-on-apple-watch)). Filter `sourceName` down to one device before totaling anything.
 
 ### Option 2: Open-source command-line tools
 

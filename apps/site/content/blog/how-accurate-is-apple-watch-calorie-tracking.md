@@ -60,7 +60,7 @@ The headline: "No device achieved an error in EE below 20 percent." Heart rate w
 A 2025 meta-analysis by Ju-Pil Choe and Minsoo Kang, published in [Physiological Measurement](https://iopscience.iop.org/article/10.1088/1361-6579/adca82), pooled 56 studies that tested the Apple Watch against reference tools. According to the [university's summary](https://egrove.olemiss.edu/umnews/7651/), the mean absolute percentage error was:
 
 - **4.43%** for heart rate
-- **8.17%** for step count
+- **8.17%** for step count (more in our [Apple Watch steps guide](/blog/how-to-track-steps-on-apple-watch))
 - **27.96%** for energy expenditure
 
 Every subgroup of the calorie data (by age, health status, watch series, intensity and activity type) exceeded the 10% threshold the authors used for acceptable accuracy. Heart rate never did. On average, the watch slightly overestimated calories, by about 0.3 calories a minute, but the individual readings scattered widely in both directions.
