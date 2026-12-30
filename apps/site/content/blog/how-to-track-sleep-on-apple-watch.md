@@ -101,7 +101,7 @@ Sleep Score arrived with watchOS 26 in 2025. Each morning you get a number from 
 
 The total maps to a label: **Very Low** (0 to 40), **Low** (41 to 60), **OK** (61 to 80), **High** (81 to 95) and **Very High** (96 and up). Tap the info button in the Sleep app for your breakdown.
 
-Apple's published breakdown has no separate points for stages. Half the score is duration and almost a third is going to bed at a consistent time, which suits a wrist tracker whose stage estimates are its least reliable output.
+Apple's published breakdown has no separate points for stages. Half the score is duration and almost a third is going to bed at a consistent time, which suits a wrist tracker whose stage estimates are its least reliable output. Our [sleep score guide](/blog/apple-watch-sleep-score) covers why it can look high after a bad night, how the ranges changed, and what to do when it's missing.
 
 You can choose which score ranges trigger a morning notification in the Watch app under **Sleep > Sleep Score Notifications**. If you only want to hear about bad nights, switch off High and Very High.
 

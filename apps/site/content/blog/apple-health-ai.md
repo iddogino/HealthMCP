@@ -22,7 +22,7 @@ With iOS 27.3 and iPadOS 27.3, Apple [released the redesigned Health app](https:
 - **A For You section** with recommendations that Apple Intelligence generates.
 - **A Longevity tab with Health Age.** Health Age can pull in Apple Watch metrics like VO2 max, resting heart rate, sleep and HRV. You can also add lab results such as hemoglobin A1c and LDL cholesterol.
 - **12 movement assessments** using the iPhone camera plus an Apple Watch or AirPods Pro 3. Per Apple, they run entirely on the device and no video gets recorded.
-- **Siri health questions.** Ask for your average sleep score or step count, for example. Apple [says](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) these are handled with on-device processing and Private Cloud Compute.
+- **Siri health questions.** Ask for your average [sleep score](/blog/apple-watch-sleep-score) or step count, for example. Apple [says](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) these are handled with on-device processing and Private Cloud Compute.
 
 The AI fitness features predate this update, though. [Workout Buddy](https://www.apple.com/newsroom/2025/06/watchos-26-delivers-more-personalized-ways-to-stay-active-and-connected/) showed up in watchOS 26 back in 2025, turning your workout data and fitness history into spoken motivational feedback. In watchOS 27 your iPhone doesn't have to be nearby anymore. Still, [Apple Support](https://support.apple.com/guide/watch/use-workout-buddy-apd65c7938e6/watchos) says it needs a Wi-Fi or cellular connection, Bluetooth headphones, and a paired Apple Intelligence-enabled iPhone.
 

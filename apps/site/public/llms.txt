@@ -24,6 +24,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 
 ## Blog
 
+- [Apple Watch Sleep Score: What It Means, How It Works](https://healthmcp.cc/blog/apple-watch-sleep-score): How Apple Watch calculates your sleep score, what a good score is, the average (about 75), why it can look high after a bad night, and missing-score fixes.
 - [How to Track Steps on Apple Watch (and How Accurate It Is)](https://healthmcp.cc/blog/how-to-track-steps-on-apple-watch): Apple Watch counts steps automatically. Where to find them, how to put steps on your watch face, how accurate studies say they are, and why totals differ.
 - [Apple Health on Mac: 6 Ways to View Your Data (2026)](https://healthmcp.cc/blog/apple-health-on-mac): There is no Apple Health app for Mac. Here are six ways to see your Health data on one: iPhone Mirroring, widgets, export, Mac apps, iPad and AI.
 - [Claude Health Beta: Requirements, Limits, Alternatives](https://healthmcp.cc/blog/claude-health-beta): Claude's health beta reads Apple Health on iPhone for US Pro, Max and Ultra users. What it can and can't see, how your data is handled, and what else works.
