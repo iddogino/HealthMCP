@@ -7,8 +7,20 @@ actor HealthReader {
     private var observers: [HKObserverQuery] = []
     var routesEnabled = false
     func setRoutesEnabled(_ enabled: Bool) { routesEnabled = enabled }
+    /// iOS shows the permission sheet once per type. Returns false when there is
+    /// nothing left to ask, so the caller can send the user to the Health app.
+    func requestAuthorizationIfNeeded(definitions: [SeriesDefinition]) async throws -> Bool {
+        guard HKHealthStore.isHealthDataAvailable() else { throw HealthMCPError.message("Apple Health is not available on this device.") }
+        let status = try await healthStore.statusForAuthorizationRequest(toShare: [], read: readTypes(definitions: definitions))
+        guard status != .unnecessary else { return false }
+        try await requestAuthorization(definitions: definitions)
+        return true
+    }
     func requestAuthorization(definitions: [SeriesDefinition]) async throws {
         guard HKHealthStore.isHealthDataAvailable() else { throw HealthMCPError.message("Apple Health is not available on this device.") }
+        try await healthStore.requestAuthorization(toShare: [], read: readTypes(definitions: definitions))
+    }
+    private func readTypes(definitions: [SeriesDefinition]) -> Set<HKObjectType> {
         var types = Set<HKObjectType>(definitions.compactMap(\.sampleType))
         // HealthKit does not authorize correlation types directly; authorize their quantities.
         types = types.filter { !($0 is HKCorrelationType) }
@@ -19,7 +31,7 @@ actor HealthReader {
         for name in ["DateOfBirth", "BiologicalSex", "BloodType", "FitzpatrickSkinType", "WheelchairUse", "ActivityMoveMode"] {
             if let type = HKObjectType.characteristicType(forIdentifier: HKCharacteristicTypeIdentifier(rawValue: "HKCharacteristicTypeIdentifier" + name)) { types.insert(type) }
         }
-        try await healthStore.requestAuthorization(toShare: [], read: types)
+        return types
     }
     func observe(definitions: [SeriesDefinition], changed: @escaping (@escaping () -> Void) -> Void) {
         observers.forEach { healthStore.stop($0) }; observers.removeAll()
