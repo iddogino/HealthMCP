@@ -146,7 +146,7 @@ Apple's one-minute SDNN readings aren't on the same scale as other wearables' ov
 
 ### Why does my Apple Watch HRV differ from my WHOOP or Oura?
 
-Different formula and different time of day: short SDNN readings across the day versus RMSSD during sleep (explained in the SDNN vs RMSSD section above). Series 12 Recovery HRV is reportedly RMSSD too, but each company filters and averages differently.
+Different formula and different time of day: short SDNN readings across the day versus RMSSD during sleep (explained in the SDNN vs RMSSD section above). Series 12 Recovery HRV is reportedly RMSSD too, but each company filters and averages differently. Our [WHOOP vs Apple Watch comparison](/blog/whoop-vs-apple-watch) covers the accuracy studies for both.
 
 ### What's a good HRV for my age?
 
