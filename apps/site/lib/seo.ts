@@ -12,13 +12,16 @@ export const ogImages = {
   blog: { url: '/og/blog.png', width: 1200, height: 630, alt: 'Health MCP guides: Apple Health + AI, privately.' },
 } satisfies Record<string, OgImage>;
 
+const TITLE_SUFFIX = ' — Health MCP';
+const MAX_TITLE_LENGTH = 60;
+
 export function pageMeta(path: string, title: string, description: string, image: OgImage = ogImage): Metadata {
   return {
-    title,
+    title: title.length + TITLE_SUFFIX.length > MAX_TITLE_LENGTH ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: 'Health MCP', url: path, title: `${title} — Health MCP`, description, images: [image] },
-    twitter: { card: 'summary_large_image', title: `${title} — Health MCP`, description, images: [image.url] },
+    openGraph: { type: 'website', siteName: 'Health MCP', url: path, title: `${title}${TITLE_SUFFIX}`, description, images: [image] },
+    twitter: { card: 'summary_large_image', title: `${title}${TITLE_SUFFIX}`, description, images: [image.url] },
   };
 }
 
