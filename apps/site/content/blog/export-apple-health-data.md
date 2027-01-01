@@ -2,7 +2,7 @@
 title: How to Export Apple Health Data (CSV, Excel, XML)
 description: Export Apple Health data from iPhone step by step, see what is inside export.zip, convert it to CSV or Excel, pull out sleep data, and keep the file private.
 date: 2026-12-14
-updated: 2026-12-28
+updated: 2027-01-01
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/export-apple-health-data.webp
@@ -156,7 +156,7 @@ Health Records stores clinical data downloaded straight from participating healt
 Your doctor almost certainly doesn't want a 2 GB XML file. Better options:
 
 - **ECG PDFs.** Go to Browse > Heart > Electrocardiograms (ECG), tap a recording, then **Export a PDF for Your Doctor** ([Apple support](https://support.apple.com/en-us/120278)). One PDF per recording.
-- **Share with Provider.** Share selected Health app data with participating US healthcare organizations. Apple says it can't decrypt the shared data it stores ([FAQ](https://support.apple.com/guide/healthregister/health-app-data-share-with-provider-faq-apd531bc6215/web), [Health privacy page](https://www.apple.com/legal/privacy/data/en/health-app/)).
+- **Share with Provider, if your Health app still offers it.** This feature sent selected Health data to participating US healthcare organizations. Apple has since taken down its FAQ, and the [iOS 27 sharing guide](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/27/ios/27) no longer has setup steps for doctors, though it still explains how to review or stop sharing with a provider. Look in the Health app's Sharing section, or ask your clinic whether it takes part.
 
 ## Keep your exported Apple Health data private
 

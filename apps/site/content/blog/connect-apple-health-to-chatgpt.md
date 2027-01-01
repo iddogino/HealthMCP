@@ -185,4 +185,4 @@ No. OpenAI says ChatGPT cannot "write information to Apple Health."
 
 No. ChatGPT web and mobile only connect to remote MCP servers (a URL or tunnel). Health MCP uses a local stdio client, and we document it for Codex CLI, Claude Code and Claude Desktop.
 
-*Hero photo: [Smartphone with ChatGPT app and laptop](https://www.flickr.com/photos/91261194@N06/52917381683/) by Jernej Furman, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*Hero photo: [Smartphone with ChatGPT app and laptop](https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_%2852917381683%29.jpg) by Jernej Furman, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
