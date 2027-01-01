@@ -3,7 +3,7 @@ title: How to Connect Apple Health to ChatGPT (2026)
 description: ChatGPT Apple Health guide: set up Health in ChatGPT (US only), the export upload route, and the local MCP route via Codex. Privacy terms and fixes included.
 date: 2026-12-07
 cluster: assistants
-updated: 2026-12-10
+updated: 2027-01-01
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-chatgpt.webp
 imageWidth: 1600
@@ -19,12 +19,12 @@ Disclosure: we make [Health MCP](/connect), an Apple Health MCP app, and it show
 
 | | Health in ChatGPT (native) | Upload an export | Codex + local MCP |
 |---|---|---|---|
-| Where | US only, 18+ | Anywhere ChatGPT is available | Anywhere Codex is available |
+| Where | US only; adults and eligible teens | Anywhere ChatGPT is available | Anywhere Codex is available |
 | Plans | Free, Go, Plus, Pro | Any plan with file uploads | Codex is included across ChatGPT plans |
 | Connect from | ChatGPT iPhone app | Any device | Your computer (Codex CLI, IDE or desktop app) |
 | Freshness | Ongoing sync | One-time snapshot | Ongoing, on request |
 | Where the data sits | OpenAI's servers, with "additional encryption protections" | OpenAI, as an ordinary chat file | Depends on the server; with Health MCP, encrypted with a key you hold |
-| Medical records | Supported US providers, One Medical, Function Health | Only what you upload | No |
+| Medical records | Supported US providers, One Medical, labs (Quest, Labcorp, Function Health) | Only what you upload | No |
 | Works in ChatGPT chat | Yes | Yes | Not on web or iPhone; Codex hosts only |
 
 Most US iPhone owners should just use the native feature. It's the easiest. The rest of this guide is about why you might not.
@@ -33,7 +33,9 @@ Most US iPhone owners should just use the native feature. It's the easiest. The 
 
 ### What it is and how it changed
 
-OpenAI announced [ChatGPT Health](https://openai.com/index/introducing-chatgpt-health/) on January 7, 2026. At first it was a waitlisted, walled-off space with its own memories. Then on July 23, 2026, OpenAI [relaunched it as Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) for logged-in US users aged 18 and over, and health data became usable in any chat instead of only inside a separate space. Why the change? OpenAI said "more than 70% of health-related conversations took place outside the dedicated health experience." The [November 19, 2026 release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) added Android (via Health Connect), the desktop app, dots and sites. Those are rolling out gradually.
+OpenAI announced [ChatGPT Health](https://openai.com/index/introducing-chatgpt-health/) on January 7, 2026. At first it was a waitlisted, walled-off space with its own memories. Then on July 23, 2026, OpenAI [relaunched it as Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) for logged-in US users aged 18 and over, and health data became usable in any chat instead of only inside a separate space. Why the change? OpenAI said "more than 70% of health-related conversations took place outside the dedicated health experience." The [November 19, 2026 release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) added Android (via Health Connect), the desktop app, dots and sites. Those are rolling out gradually. On December 9, OpenAI added lab results from Labcorp and Quest Diagnostics.
+
+The July launch was 18 and over, but that has changed. OpenAI's [parent resources page](https://chatgpt.com/parent-resources/safety-protections/) now says "eligible teens in the U.S. can connect Apple Health and supported medical records in Health." It's on by default for them, and a linked parent or guardian can turn it off.
 
 The [Help Center](https://help.openai.com/en/articles/20001036-health-in-chatgpt) says Health is "available to eligible, logged-in ChatGPT Free, Go, Plus, and Pro users in the U.S." and that "Connecting Apple Health requires an iPhone." On platforms, OpenAI's own pages disagree a bit. The [product page](https://chatgpt.com/health/) still says "web and iOS." The Help Center lists web, iOS, Android and the desktop app, noting that Android and desktop are still rolling out. Doesn't really matter for Apple Health. You connect it from the iPhone app, and after the sync you can use the data anywhere in ChatGPT.
 
@@ -72,7 +74,7 @@ Go to **Health > Accounts**, tap **•••** next to Apple Health, then **Mana
 
 ## Option 2: Upload an Apple Health export
 
-Not eligible for Health, or only need a one-off analysis? Use this. Follow [Apple's steps](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios) to export: open the Health app, tap **Summary**, tap your picture or initials, tap **Export All Health Data**, and pick how to share the file. You'll get `export.zip`, and inside it `export.xml`.
+Not eligible for Health, or only need a one-off analysis? Use this. Follow [Apple's steps](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios) to export: open the Health app, tap **Summary**, tap your picture or initials, tap **Export All Health Data**, and pick how to share the file. On an iPhone with Apple Intelligence running iOS 27.3 or later, [your profile is under **Browse**](https://support.apple.com/en-us/104997), so tap that instead of Summary. You'll get `export.zip`, and inside it `export.xml`.
 
 The problem? `export.xml` is often enormous. A few years of history can hit hundreds of megabytes, and iPhone and Apple Watch records overlap. Big files can bump into ChatGPT's upload and context limits. Even when they fit, a model has a hard time reading them reliably. What helps:
 
@@ -97,7 +99,7 @@ With the Model Context Protocol (MCP), an assistant can call tools on another sy
 
 **ChatGPT desktop app: local servers through its Codex side.** This one surprised us. OpenAI's docs say "the ChatGPT desktop app, Codex CLI, and IDE extension support MCP servers and share MCP configuration for the same Codex host." They list **STDIO servers** (local processes started by a command) as supported, and the desktop app has **Settings > MCP servers > Add server**, where you choose STDIO and enter a command. So a server you add with `codex mcp add` should show up there too, and vice versa. We haven't tested Health MCP in the desktop app yet, so we don't claim it works there; the Codex CLI path below is the one we document.
 
-**Codex CLI and IDE extension: local stdio supported, and this is what we document.** OpenAI's [Codex plan article](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) says "Codex is included across ChatGPT plans, including Free and Go," and you sign in with your ChatGPT account. Usage limits differ by plan. One gotcha: OpenAI's July post said Health in ChatGPT "is not yet available in Codex," so your Health-synced data won't follow you there.
+**Codex CLI and IDE extension: local stdio supported, and this is what we document.** OpenAI's [Codex plan article](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) says "Codex is included across ChatGPT plans, including Free and Go," and you sign in with your ChatGPT account. Usage limits differ by plan. On an Intel-based Mac? OpenAI [ends official support](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) for the Codex CLI, the IDE extension and the ChatGPT desktop app there on January 15, 2027, though existing installs won't be disabled. One gotcha: OpenAI's July post said Health in ChatGPT "is not yet available in Codex," so your Health-synced data won't follow you there.
 
 ### Setting up Health MCP with Codex CLI
 
@@ -146,7 +148,7 @@ Then there's accuracy. A February 2026 [Nature Medicine study](https://www.natur
 
 ## Troubleshooting
 
-- **Health isn't in the sidebar.** Look in Explore or the ••• menu, update the app, and make sure you're in the US and 18 or older. Parental controls and age prediction can hide Health too.
+- **Health isn't in the sidebar.** Look in Explore or the ••• menu, update the app, and make sure you're in the US. On a teen account, a linked parent may have turned Health off.
 - **Connected, but no data.** On the iPhone, open **Settings > Apps > Health > Data Access & Devices > ChatGPT** and turn on read access for the categories you want. Then check sync status in ChatGPT at **Health > ••• > Apple Health**.
 - **Wearable data is missing.** Confirm the wearable's app writes to Apple Health. Proprietary scores may never show up.
 - **ChatGPT ignores your data.** Add @Health to the message and check **Settings > Plugins > Health**.
@@ -157,7 +159,7 @@ Then there's accuracy. A February 2026 [Nature Medicine study](https://www.natur
 
 ### Is ChatGPT Health available outside the US?
 
-No. As of December 2026, OpenAI's Help Center lists Health as US-only. The January waitlist version left out the EEA, Switzerland and the UK, and we haven't seen OpenAI announce dates for anywhere else. Outside the US, upload an export or use Codex with a local MCP server. Our guide to [what to do when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available) covers the country-by-country picture, the old waitlist and why we'd skip a VPN.
+No. As of January 1, 2027, OpenAI's Help Center lists Health as US-only. The January waitlist version left out the EEA, Switzerland and the UK, and we haven't seen OpenAI announce dates for anywhere else. Outside the US, upload an export or use Codex with a local MCP server. Our guide to [what to do when ChatGPT Health isn't available in your country](/blog/chatgpt-health-not-available) covers the country-by-country picture, the old waitlist and why we'd skip a VPN.
 
 ### Is ChatGPT Health free?
 

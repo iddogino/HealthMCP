@@ -1,7 +1,8 @@
 ---
 title: ChatGPT Health Not Available in Your Country? (2026)
-description: ChatGPT Health not available in your country? It's US-only as of Dec 2026. Why, the old waitlist, VPN risks, and the options that work in the UK, EU and Canada.
+description: ChatGPT Health not available in your country? It's US-only as of Jan 2027. Why, the old waitlist, VPN risks, and the options that work in the UK, EU and Canada.
 date: 2026-12-08
+updated: 2027-01-01
 cluster: assistants
 author: Iddo Gino
 image: /blog/img/chatgpt-health-not-available.webp
@@ -10,9 +11,9 @@ imageHeight: 814
 imageAlt: Colorful pins stuck in a world map, illustrating that ChatGPT Health is only available in some countries
 ---
 
-If ChatGPT Health isn't available in your country, your account is fine. It's a location limit. As of December 8, 2026, OpenAI's [Health in ChatGPT help article](https://help.openai.com/en/articles/20001036-health-in-chatgpt) says Health is available only to "eligible, logged-in ChatGPT Free, Go, Plus, and Pro users in the U.S." Paying for a plan won't fix it. Neither will a new phone or a reinstall. There are still real options, though. You can upload an Apple Health export to regular ChatGPT, or run a local MCP client that reads your health data directly. Below I'll walk through both, along with the waitlist history and the VPN question.
+If ChatGPT Health isn't available in your country, your account is fine. It's a location limit. As of January 1, 2027, OpenAI's [Health in ChatGPT help article](https://help.openai.com/en/articles/20001036-health-in-chatgpt) says Health is available only to "eligible, logged-in ChatGPT Free, Go, Plus, and Pro users in the U.S." Paying for a plan won't fix it. Neither will a new phone or a reinstall. There are still real options, though. You can upload an Apple Health export to regular ChatGPT, or run a local MCP client that reads your health data directly. Below I'll walk through both, along with the waitlist history and the VPN question.
 
-*Last checked: December 8, 2026. OpenAI edits this page a lot, so check the help article before you rely on anything here.*
+*Last checked: January 1, 2027. OpenAI edits this page a lot, so check the help article before you rely on anything here.*
 
 ## Why ChatGPT Health is not available in my country
 
@@ -38,7 +39,7 @@ There are at least three situations people run into. Each has a different cause.
 
 I pulled these checks from the [help article](https://help.openai.com/en/articles/20001036-health-in-chatgpt) and OpenAI's [July launch post](https://openai.com/index/health-in-chatgpt/):
 
-1. Confirm you're logged in and on Free, Go, Plus or Pro. The July launch covered users 18 and older. Business, Enterprise and Edu workspaces aren't included. HIPAA covered entities and business associates get pointed to ChatGPT for Healthcare or ChatGPT for Clinicians instead.
+1. Confirm you're logged in and on Free, Go, Plus or Pro. The July launch covered users 18 and older; OpenAI's [parent resources page](https://chatgpt.com/parent-resources/safety-protections/) now says eligible U.S. teens can use Health too. Business, Enterprise and Edu workspaces aren't included. HIPAA covered entities and business associates get pointed to ChatGPT for Healthcare or ChatGPT for Clinicians instead.
 2. Update the ChatGPT app.
 3. Check the **Explore** menu or the web **•••** menu. Don't just look at the sidebar.
 4. Is your account linked to a parent or guardian? Then parental controls may have turned Health off.
@@ -52,6 +53,7 @@ Most of the confusion traces back to this history. That's especially true if you
 - **January 7, 2026:** OpenAI announced [ChatGPT Health](https://openai.com/index/introducing-chatgpt-health/) with a waitlist and a small set of early users. Eligibility covered Free, Go, Plus and Pro users "outside of the European Economic Area, Switzerland, and the United Kingdom." Some early users outside the U.S. got in. [Medical Republic](https://www.medicalrepublic.com.au/chatgpt-health-rolls-out-in-australia/122515), for one, reported a limited rollout to early users in Australia.
 - **July 23, 2026:** [Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) launched for "logged-in ChatGPT users 18 and older in the U.S. on web and iOS." The pilot's broader eligibility didn't carry over.
 - **November 19, 2026:** The [release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) added Android (via Health Connect), the desktop app, dots and sites. They also repeated that Health is for Free, Go, Plus and Pro users in the U.S. So that release added devices. Not countries.
+- **December 9, 2026:** [Labcorp and Quest Diagnostics](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) lab results became connectable. Again, U.S. users only.
 
 ### Is there still a ChatGPT Health waitlist?
 
@@ -61,7 +63,7 @@ Not one that goes anywhere. U.S. access is general and rolling out to eligible a
 
 | Region | Built-in ChatGPT Health | Routes that work today |
 |---|---|---|
-| United States | Yes (Free/Go/Plus/Pro; launched for 18+) | Built-in Health, or any option below |
+| United States | Yes (Free/Go/Plus/Pro; adults and eligible teens) | Built-in Health, or any option below |
 | UK | No. Excluded since day one, and OpenAI says it is doing compliance work first | Upload an export, or use a local MCP client |
 | EU/EEA and Switzerland | No. Excluded since day one | Upload an export, or use a local MCP client |
 | Canada | No. No announced date ([forum request](https://community.openai.com/t/bring-chatgpt-health-apple-health-integration-to-canada/1402703)) | Upload an export, or use a local MCP client |
@@ -82,7 +84,7 @@ General health questions still work in ChatGPT in any supported country. The par
 
 Any plan, any supported country.
 
-1. On your iPhone, open **Health**, tap **Summary**, tap your picture or initials, then tap **Export All Health Data** ([Apple's guide](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)).
+1. On your iPhone, open **Health**, tap **Summary**, tap your picture or initials, then tap **Export All Health Data** ([Apple's guide](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)). On an iPhone with Apple Intelligence running iOS 27.3 or later, [your profile is under **Browse**](https://support.apple.com/en-us/104997), so tap that instead of Summary.
 2. AirDrop or save the ZIP to your computer, then see how big it is:
 
 ```bash
