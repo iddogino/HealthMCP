@@ -3,11 +3,11 @@ title: How to Connect Apple Health to Claude (3 Ways, 2026)
 description: Connect Apple Health to Claude three ways: the native iPhone integration, a manual export, or a local MCP server for Claude Desktop and Claude Code.
 date: 2026-12-01
 cluster: assistants
-updated: 2026-12-24
+updated: 2027-01-01
 author: Iddo Gino
 image: /blog/img/connect-apple-health-to-claude.webp
-imageWidth: 1024
-imageHeight: 683
+imageWidth: 1600
+imageHeight: 1067
 imageAlt: Apple Watch showing Move, Exercise and Stand activity rings, the kind of Apple Health data you can connect to Claude
 ---
 
@@ -57,7 +57,7 @@ As for privacy, Anthropic [says](https://www.anthropic.com/news/healthcare-life-
 
 You're just sharing a file here. So it works on any plan, in any country.
 
-1. On your iPhone, open **Health**, tap **Summary**, tap your picture or initials (top right), then tap **Export All Health Data** ([Apple's instructions](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)).
+1. On your iPhone, open **Health**, tap **Summary**, tap your picture or initials (top right), then tap **Export All Health Data** ([Apple's instructions](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)). On an iPhone with Apple Intelligence running iOS 27.3 or later, [your profile is under **Browse**](https://support.apple.com/en-us/104997), so tap that instead of Summary.
 2. Wait while it builds `export.zip`. Inside you'll usually find `export.xml`, plus folders for electrocardiograms and workout routes if you have that data.
 3. Get the file onto your computer and share it with Claude.
 
@@ -216,4 +216,4 @@ Anthropic says "we do not use users' health data to train models." Health detail
 
 In the US, on a paid plan, mostly on your phone? Try the native integration first. It takes about a minute. If you'd rather work in Claude Desktop or Claude Code, you're outside the US, or you want ongoing sync without readable data sitting in someone else's cloud, go with a local MCP bridge. Health MCP is one free option, and the [connect guide](/connect) walks through the full setup. Using OpenAI's tools instead? Our [guide to connecting Apple Health to ChatGPT](/blog/connect-apple-health-to-chatgpt) covers Health in ChatGPT, exports and the Codex route.
 
-*Hero photo: [Apple Watch Sport, Activity Glance](https://www.flickr.com/photos/73322482@N00/16722196893) by Peter Parkes, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*Hero photo: [Apple Watch Sport, Activity Glance](https://www.flickr.com/photos/73322482@N00/16722196893) by Peter Parkes, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Watch_Sport_%E2%80%93_Activity_Glance_(16722196893).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*

@@ -2,6 +2,7 @@
 title: Your 2026 Apple Watch Year in Review: How to Get One
 description: Apple has no Apple Watch year in review. Build your own 2026 recap from Fitness and Health, recap apps, a CSV export, or AI prompts over your Apple Health data.
 date: 2026-12-09
+updated: 2027-01-01
 cluster: watch-data
 author: Iddo Gino
 image: /blog/img/apple-watch-year-in-review.webp
@@ -10,7 +11,7 @@ imageHeight: 1067
 imageAlt: Person tapping an Apple Watch on their wrist, the starting point for an Apple Watch year in review
 ---
 
-There's no Apple Watch year in review. Not from Apple, anyway. As of December 2026 (iOS 27.2 and watchOS 27), the Fitness and Health apps don't have a "Wrapped" or any kind of year-end recap, even though Apple Music launched [Replay '26 on November 30](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/). You can still build a good one yourself. I see four ways to do it: dig through Apple's own screens, use a third-party recap app, export your data and summarize it yourself, or have an AI assistant write the recap from your Health data. I'll go through each one, then finish with a checklist of metrics worth including.
+There's no Apple Watch year in review. Not from Apple, anyway. As of January 1, 2027, Apple's guides for the Fitness and Health apps don't describe a "Wrapped" or any kind of year-end recap, even though Apple Music launched [Replay '26 on November 30](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/). You can still build a good one yourself. I see four ways to do it: dig through Apple's own screens, use a third-party recap app, export your data and summarize it yourself, or have an AI assistant write the recap from your Health data. I'll go through each one, then finish with a checklist of metrics worth including.
 
 ## Does Apple Watch have a year in review?
 
@@ -18,7 +19,7 @@ No. Apple's support guides for the [Watch Activity app](https://support.apple.co
 
 Some older guides claim Apple Fitness "provides a basic year-end summary." Apple's own documentation says otherwise. Don't waste time hunting for it.
 
-The closest Apple gets is the **Weekly Summary** in the Activity app on your watch. [Apple](https://support.apple.com/guide/watch/check-your-activity-progress-apd3bf6d85a6/watchos) says it shows "a daily average and weekly total of the progress you've made toward closing your rings." There's no monthly or yearly version. The redesigned Health app [announced in September](https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/) adds [Insights and Longevity tabs](https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support/) that draw on long-term data, but Apple doesn't pitch either as an annual recap. And you can't get it in the public iOS 27.2 release yet. It's in the iOS 27.3 beta, and Apple says it ships later this year.
+The closest Apple gets is the **Weekly Summary** in the Activity app on your watch. [Apple](https://support.apple.com/guide/watch/check-your-activity-progress-apd3bf6d85a6/watchos) says it shows "a daily average and weekly total of the progress you've made toward closing your rings." There's no monthly or yearly version. The redesigned Health app [arrived on December 14](https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/) with iOS 27.3, for iPhones that support Apple Intelligence. Its new Insights and Longevity tabs draw on long-term data, but Apple doesn't pitch either as an annual recap.
 
 ## Route 1: Build it yourself from the Fitness and Health apps (free)
 
@@ -37,12 +38,12 @@ Want a shortcut? iOS 18.2 and later include [Shortcuts actions](https://support.
 
 ### Health app: the Y view, and why its numbers look off
 
-In **Health**, go to **Browse > Activity > Steps** (or Resting Heart Rate, Cardio Fitness, Sleep and so on) and tap **Y**. Two gotchas:
+In **Health**, go to **Browse > Activity > Steps** (or Resting Heart Rate, Cardio Fitness, Sleep and so on) and tap **Y**. In the redesigned iOS 27.3 app, the Activity category is called **Movement**. Two gotchas:
 
 - **You're looking at averages, not totals.** Each of the 12 bars is a *daily average* for that month. Nowhere will it say "4.1 million steps this year."
 - **It's a rolling 12 months, not January to December.** If you want a clean calendar year, check on December 31 or later, or use an export.
 
-**Highlights** (further down the same screen, or under [Summary > Show All Highlights](https://support.apple.com/guide/iphone/view-your-health-data-iphe3d379c32/ios)) will occasionally compare calendar years in one sentence, something like "This year, you're walking more on average than you did in 2025" ([per Health Stats](https://healthstats.app/blog/apple-health-year-in-review/)). Health [Trends](https://support.apple.com/guide/iphone/view-your-health-data-iphe3d379c32/ios) can also flag significant changes in resting heart rate, steps and sleep.
+**Highlights** (further down the same screen, or under [Summary > Show All Highlights](https://support.apple.com/guide/iphone/view-your-health-data-iphe3d379c32/ios), or in a category on the [Insights tab](https://support.apple.com/en-us/104997) in the redesigned app) will occasionally compare calendar years in one sentence, something like "This year, you're walking more on average than you did in 2025" ([per Health Stats](https://healthstats.app/blog/apple-health-year-in-review/)). Health [Trends](https://support.apple.com/guide/iphone/view-your-health-data-iphe3d379c32/ios) can also flag significant changes in resting heart rate, steps and sleep.
 
 For a real yearly total without paying anything, multiply each monthly average by the number of days in that month and add them up. Or skip the math and use Route 3.
 
@@ -57,7 +58,7 @@ A handful of indie apps read HealthKit and turn your year into a shareable, stor
 | [Gentler Streak](https://apps.apple.com/us/app/gentler-streak-workout-tracker/id1576857102) | Check the app | The 2025 Activity Recap was free under Streak tab > My Activity Recaps ([BGR](https://www.bgr.com/2052282/apple-watch-fitness-recap-2025-on-iphone/)) |
 | [Health Stats](https://healthstats.app/blog/apple-fitness-wrapped/) | Yearly "reports"; the 2026 one arrives Jan 1, 2027 | Also weekly and monthly |
 
-Outside Apple's world, the best-known fitness recap is **Strava Year in Sport**. It only counts Apple Watch workouts you've synced to Strava. According to [Strava's help page](https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport), it's for subscribers, needs at least 3 uploads in 2026, and lives only in the mobile app. That same page also says it "will be available to all users starting 12/10."
+Outside Apple's world, the best-known fitness recap is **Strava Year in Sport**. It only counts Apple Watch workouts you've synced to Strava. According to [Strava's help page](https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport), it's for subscribers, needs at least 3 uploads in 2026, and lives only in the mobile app. It opened to all subscribers on December 10.
 
 Every recap app will ask to read a full year of your health data. So before you tap Allow, look at its App Store privacy label, grant only the data types it actually needs, and revoke access afterwards under **Health > profile > Privacy > Apps** ([Apple's steps](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)).
 
@@ -65,7 +66,7 @@ Every recap app will ask to read a full year of your health data. So before you 
 
 Want every single data point? This is the official way. On your iPhone:
 
-1. Open **Health**, tap **Summary**, then tap your picture or initials.
+1. Open **Health**, tap **Summary**, then tap your picture or initials. On an iPhone with Apple Intelligence running iOS 27.3 or later, [your profile is under **Browse**](https://support.apple.com/en-us/104997), so tap that instead of Summary.
 2. Tap **Export All Health Data** and pick where to send it ([Apple's steps](https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios)).
 
 What you get is an `export.zip` with `apple_health_export/export.xml` inside. It's unencrypted and has everything in it. AirDrop it to your own Mac. Don't email it.

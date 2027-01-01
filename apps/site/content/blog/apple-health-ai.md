@@ -34,7 +34,7 @@ Short version: Apple never announced one as a standalone product. In February 20
 
 ### Chatbots that read Apple Health
 
-- **ChatGPT.** [Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) launched July 23, 2026 for logged-in U.S. users 18+ on the Free, Go, Plus and Pro plans. You'll need an iPhone to connect Apple Health, per the [help center](https://help.openai.com/en/articles/20001036-health-in-chatgpt). Setup details are in our [ChatGPT setup guide](/blog/connect-apple-health-to-chatgpt). Can't find the feature? See [why ChatGPT Health may not be available](/blog/chatgpt-health-not-available).
+- **ChatGPT.** [Health in ChatGPT](https://openai.com/index/health-in-chatgpt/) launched July 23, 2026 for logged-in U.S. users 18+ on the Free, Go, Plus and Pro plans, and [now covers eligible U.S. teens](https://chatgpt.com/parent-resources/safety-protections/) as well. You'll need an iPhone to connect Apple Health, per the [help center](https://help.openai.com/en/articles/20001036-health-in-chatgpt). Setup details are in our [ChatGPT setup guide](/blog/connect-apple-health-to-chatgpt). Can't find the feature? See [why ChatGPT Health may not be available](/blog/chatgpt-health-not-available).
 - **Claude.** The Claude iPhone app can read Apple Health in a [U.S.-only beta](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps) on the Pro, Max and Ultra plans. Access is read-only. There's no separate setup step: ask a health question, and Claude asks permission for the data it needs. Our [Claude guide](/blog/connect-apple-health-to-claude) covers the integration, including the parts that don't reach Claude Desktop or claude.ai on the web.
 - **Perplexity.** U.S. Pro and Max subscribers can connect Apple Health to [Perplexity Health](https://www.perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health). You hook it up from the iOS app, and the Apple Health features require you to be 18 or older.
 
@@ -171,7 +171,7 @@ Not as a separate product. Bloomberg reported in February 2026 that Apple had sc
 
 ### Can ChatGPT read Apple Health?
 
-Yes. Health in ChatGPT handles it for U.S. users 18+ on the Free, Go, Plus and Pro plans, and you connect Apple Health from the ChatGPT iPhone app. Outside the U.S., you're looking at exports or third-party connectors.
+Yes. Health in ChatGPT handles it for eligible U.S. users on the Free, Go, Plus and Pro plans, and you connect Apple Health from the ChatGPT iPhone app. Outside the U.S., you're looking at exports or third-party connectors.
 
 ### Can Siri analyze my health data?
 
