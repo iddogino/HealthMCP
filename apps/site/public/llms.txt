@@ -21,6 +21,7 @@ Connections can be revoked, optional data groups disabled, the key rotated, or t
 - [Privacy](https://healthmcp.cc/privacy): what is stored, encryption details, retention and deletion
 - [Support](https://healthmcp.cc/support): first sync, permissions, pairing, keys, notifications, storage limits
 - [About](https://healthmcp.cc/about): who makes Health MCP and how to get in touch
+- [How accurate is Apple Watch?](https://healthmcp.cc/apple-watch-accuracy): validation studies for heart rate, steps, calories, sleep, VO2 max and HRV in one place
 - [Apple Health export to CSV converter](https://healthmcp.cc/tools/apple-health-export-to-csv): free tool that turns an Apple Health export into CSV files in the browser
 - [Blog](https://healthmcp.cc/blog): guides to connecting Apple Health with AI assistants
 
