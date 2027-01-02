@@ -106,6 +106,8 @@ That has an upside. Trends are more trustworthy than single numbers, as long as 
 
 ## Why calories are so much harder than heart rate
 
+Calories have a much larger average error than heart rate or steps in our [Apple Watch accuracy overview](/apple-watch-accuracy).
+
 Heart rate is measured directly by the optical sensor. Calories are a prediction stacked on top of it, and each step adds error:
 
 - **Heart rate rises for reasons that burn few extra calories**, like heat, stress or caffeine. The watch sees a faster pulse and has to guess why.

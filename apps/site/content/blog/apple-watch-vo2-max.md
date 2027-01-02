@@ -160,6 +160,6 @@ One conference abstract that tested 55 young adults' own watches found both bran
 
 The Health app offers it when it decides your earlier estimates could be more accurate. Tapping Update recalculates past values, and a notification shows how they changed.
 
-For more on what your watch measures and how far to trust it, see our guides to [Apple Watch calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking) and [sleep tracking](/blog/how-to-track-sleep-on-apple-watch).
+For more on what your watch measures and how far to trust it, see our [summary of accuracy studies by metric](/apple-watch-accuracy) and our guides to [Apple Watch calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking) and [sleep tracking](/blog/how-to-track-sleep-on-apple-watch).
 
 *Hero photo: "Apple Watch Nike+" by Maurizio Pesce, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Watch_Nike%2B_(28956976313).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped.*

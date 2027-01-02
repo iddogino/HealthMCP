@@ -156,6 +156,6 @@ Apple doesn't publish one. HRV generally declines with age, and the spread betwe
 
 On Series 12 and Ultra 4, yes. Apple shows Recovery HRV for day-to-day stress and recovery signals, and overall HRV for broader health trends. Apple's own pages don't give the formulas, but Apple told DC Rainmaker that Recovery HRV (and the HRV in Vitals) is RMSSD averaged across sleep, while the older HRV stays SDNN. Treat them as separate metrics with separate baselines.
 
-For more on what your watch measures and how far to trust it, see our guides to [sleep tracking](/blog/how-to-track-sleep-on-apple-watch), [VO2 max](/blog/apple-watch-vo2-max) and [calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking).
+For more on what your watch measures and how far to trust it, see our [summary of accuracy studies by metric](/apple-watch-accuracy) and our guides to [sleep tracking](/blog/how-to-track-sleep-on-apple-watch), [VO2 max](/blog/apple-watch-vo2-max) and [calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking).
 
 *Hero photo: "Apple Watch" by whity, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Watch_(53423681672).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped.*

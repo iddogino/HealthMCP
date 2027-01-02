@@ -165,6 +165,6 @@ As accurate as the source behind them. Studies put Apple Watch's average error a
 
 In the 2026 PLOS One study, Apple Watch Series 6 read 2% above a hip sensor and Fitbit Sense read 18% above it. That's one study, with about 20 people per device and 2020 hardware, so don't treat it as a ranking of current models.
 
-For the watch's other numbers, see our guides to [calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking), [VO2 max](/blog/apple-watch-vo2-max) and [sleep tracking](/blog/how-to-track-sleep-on-apple-watch).
+For the watch's other numbers, see our [Apple Watch accuracy overview](/apple-watch-accuracy) and our guides to [calorie accuracy](/blog/how-accurate-is-apple-watch-calorie-tracking), [VO2 max](/blog/apple-watch-vo2-max) and [sleep tracking](/blog/how-to-track-sleep-on-apple-watch).
 
 *Hero photo: "Smart watch" by energepic.com, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smart_watch.jpg), CC0, cropped.*

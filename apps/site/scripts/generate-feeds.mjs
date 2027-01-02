@@ -13,6 +13,7 @@ const staticPages = [
   { loc: '/privacy', name: 'Privacy', summary: 'what is stored, encryption details, retention and deletion' },
   { loc: '/support', name: 'Support', summary: 'first sync, permissions, pairing, keys, notifications, storage limits' },
   { loc: '/about', name: 'About', summary: 'who makes Health MCP and how to get in touch' },
+  { loc: '/apple-watch-accuracy', name: 'How accurate is Apple Watch?', summary: 'validation studies for heart rate, steps, calories, sleep, VO2 max and HRV in one place' },
   { loc: '/tools/apple-health-export-to-csv', name: 'Apple Health export to CSV converter', summary: 'free tool that turns an Apple Health export into CSV files in the browser' },
 ];
 const staticRoutes = staticPages.map(({ loc }) => ({ loc, lastmod: pageDates[loc] }));
